@@ -1,0 +1,248 @@
+\documentclass[10pt,twoside,openany]{book}
+\usepackage[paperwidth=7.5in,paperheight=9.75in,inner=0.85in,outer=0.7in,top=0.85in,bottom=0.85in,headsep=0.22in,footskip=0.42in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{newtxtext}\usepackage{newtxmath}
+\usepackage[scale=0.84]{sourcecodepro}
+\usepackage[expansion=false]{microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{colortbl}
+\definecolor{BFnavy}{HTML}{12305A}\definecolor{BFteal}{HTML}{0F8B8D}\definecolor{BFamber}{HTML}{D98E04}
+\definecolor{BFblue}{HTML}{2B6CB0}\definecolor{BFred}{HTML}{C0392B}\definecolor{BFgreen}{HTML}{2F855A}
+\definecolor{BFviolet}{HTML}{6B46C1}\definecolor{BFgray}{HTML}{5A6270}
+\usepackage{graphicx,eso-pic,adjustbox}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric,shadows}
+\usepackage{pgfplots}\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.17}
+\usepackage{booktabs,tabularx,longtable,array}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\usepackage[font=small,labelfont={bf,sf,color=BFteal},textfont=sf,skip=6pt,justification=raggedright,singlelinecheck=false]{caption}
+\usepackage{enumitem}\setlist{itemsep=2pt,topsep=4pt}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec,titletoc}\usepackage{needspace}\usepackage{hyphenat}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,frame=l,framerule=2pt,rulecolor=\color{BFteal},backgroundcolor=\color{BFteal!5},xleftmargin=8pt,columns=fullflexible,keepspaces=true}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true,linkcolor=BFnavy,urlcolor=BFblue,pdfauthor={Arpit Explains (book edition: Yash Kavaiya)},pdftitle={Evolution --- The Complete Course}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\raggedbottom
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.6}\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}\setcounter{topnumber}{3}\setcounter{totalnumber}{4}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}\setlength{\floatsep}{10pt plus 2pt}\setlength{\intextsep}{10pt plus 2pt}
+
+% ---- headings
+\newcommand{\BFchapterhead}[1]{\begin{tikzpicture}[baseline=(b.north)]
+ \node[fill=BFteal,rounded corners=6pt,text=white,font=\sffamily\bfseries\fontsize{30}{30}\selectfont,minimum width=1.55cm,minimum height=1.55cm] (b) {\thechapter};
+ \node[anchor=west,text width=\dimexpr\linewidth-2.3cm\relax,font=\sffamily\bfseries\fontsize{20}{24}\selectfont,text=BFnavy,align=left] at ([xshift=0.45cm]b.east) {\nohyphens{#1}};
+\end{tikzpicture}\par\vspace{6pt}{\color{BFteal}\rule{\linewidth}{1.2pt}}}
+\titleformat{\chapter}[block]{\normalfont}{}{0pt}{\BFchapterhead}
+\titleformat{name=\chapter,numberless}[block]{\sffamily\bfseries\fontsize{22}{26}\selectfont\color{BFnavy}}{}{0pt}{}[\vspace{4pt}{\color{BFteal}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{0pt}{16pt}
+\titleformat{\section}{\needspace{5\baselineskip}\sffamily\Large\bfseries\color{BFnavy}}{\color{BFteal}\thesection}{0.6em}{}
+\titleformat{\subsection}{\needspace{5\baselineskip}\sffamily\large\bfseries\color{BFnavy}}{\color{BFteal}\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{BFnavy}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt}{5pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt}{3pt}
+\titleformat{\part}[display]{\centering\sffamily}{\large\color{BFteal}\MakeUppercase{\partname}\ \thepart}{12pt}{\Huge\bfseries\color{BFnavy}}[\vspace{8pt}{\color{BFteal}\rule{4cm}{1pt}}]
+
+% ---- running header / footer: chapter name / Yash Kavaiya
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\chaptermark}[1]{\markboth{\ifnum\value{chapter}>0 Chapter~\thechapter.\ \fi#1}{}}
+\fancyhead[LE,RO]{\sffamily\footnotesize\color{BFgray}\nouppercase{\leftmark}}
+\fancyfoot[C]{\sffamily\footnotesize\color{BFgray}Yash Kavaiya}
+\fancyfoot[LE,RO]{\sffamily\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.4pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\sffamily\footnotesize\color{BFgray}Yash Kavaiya}\fancyfoot[LE,RO]{\sffamily\footnotesize\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% ---- callouts (left accent bar, colour = signal)
+\newcommand{\BFmakebox}[3]{\newtcolorbox{#1}[1]{enhanced,breakable,colback=#2!6,colframe=#2,boxrule=0pt,leftrule=3pt,arc=0pt,outer arc=0pt,
+  left=8pt,right=8pt,top=5pt,bottom=5pt,fontupper=\small,before skip=9pt,after skip=9pt,
+  before upper={{\sffamily\bfseries\color{#2}#3\ ##1.}\ }}}
+\BFmakebox{definitionbox}{BFteal}{\faBookOpen\ Definition ---}
+\BFmakebox{tipbox}{BFblue}{\faLightbulb[regular]\ Pro tip ---}
+\BFmakebox{warningbox}{BFred}{\faExclamationTriangle\ Watch out ---}
+\BFmakebox{lessonbox}{BFgreen}{\faCheckCircle[regular]\ Lesson ---}
+\BFmakebox{notebox}{BFamber}{\faStickyNote[regular]\ Note ---}
+\newtcolorbox{qabox}[1]{enhanced,breakable,colback=BFviolet!5,colframe=BFviolet,boxrule=0pt,leftrule=3pt,arc=0pt,outer arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt,fontupper=\small,
+  before upper={{\sffamily\bfseries\color{BFviolet}\faQuestionCircle[regular]\ Q.\ #1}\par\smallskip{\sffamily\bfseries\color{BFviolet}A.}\ },before skip=7pt,after skip=7pt}
+\newtcolorbox{BFoverview}{enhanced,colback=BFnavy!4,colframe=BFnavy!4,arc=2pt,left=10pt,right=10pt,top=7pt,bottom=7pt,fontupper=\itshape,before skip=4pt,after skip=8pt}
+\newtcolorbox{objectivesbox}{enhanced,breakable,colback=white,colframe=BFteal,boxrule=0.8pt,arc=3pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fontupper=\small,
+  title={\sffamily\bfseries\faBullseye\ \ Learning objectives},coltitle=white,colbacktitle=BFteal,attach boxed title to top left={xshift=8pt,yshift=-8pt},boxed title style={arc=2pt,boxrule=0pt},top=12pt}
+\newtcolorbox{videobox}[1]{enhanced,breakable,colback=BFgray!5,colframe=BFgray!40,boxrule=0.6pt,arc=3pt,left=8pt,right=8pt,top=12pt,bottom=6pt,fontupper=\small,
+  title={\sffamily\bfseries\faYoutube\ \ In the lecture: #1},coltitle=white,colbacktitle=BFgray,attach boxed title to top left={xshift=8pt,yshift=-8pt},boxed title style={arc=2pt,boxrule=0pt}}
+\newtcolorbox{casestudy}[1]{enhanced,breakable,colback=BFamber!5,colframe=BFamber,boxrule=0.8pt,arc=3pt,left=9pt,right=9pt,top=12pt,bottom=7pt,fontupper=\small,
+  title={\sffamily\bfseries\faSearch\ \ Case study: #1},coltitle=white,colbacktitle=BFamber,attach boxed title to top left={xshift=8pt,yshift=-8pt},boxed title style={arc=2pt,boxrule=0pt},before skip=10pt,after skip=10pt}
+\newtcolorbox{goldenrules}{enhanced,breakable,colback=BFnavy!3,colframe=BFnavy,boxrule=1pt,arc=3pt,left=10pt,right=10pt,top=14pt,bottom=8pt,fontupper=\small,
+  title={\sffamily\bfseries\faStar\ \ Golden Rules --- Chapter Cheat Sheet},coltitle=white,colbacktitle=BFnavy,attach boxed title to top center={yshift=-9pt},boxed title style={arc=3pt,boxrule=0pt},before skip=12pt,after skip=10pt}
+
+% ---- TikZ infographic styles
+\tikzset{BFcard/.style={rectangle,rounded corners=5pt,line width=0.9pt,align=center,font=\sffamily\small,minimum height=1.25cm,inner sep=6pt,drop shadow={opacity=0.12,shadow xshift=1pt,shadow yshift=-1pt}},
+ BFlayer/.style={rectangle,rounded corners=4pt,line width=0.9pt,align=center,font=\sffamily\small,minimum height=0.78cm},
+ BFarrow/.style={-{Stealth[length=7pt,width=6pt]},line width=1.1pt,color=BFgray},
+ BFline/.style={line width=1pt},
+ BFedge/.style={font=\sffamily\scriptsize,text=BFgray,fill=white,inner sep=1.5pt}}
+
+% Unicode that LLM prose may contain
+\DeclareUnicodeCharacter{20B9}{\text{Rs.}\,}
+\DeclareUnicodeCharacter{00B0}{\ensuremath{^\circ}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{2190}{\ensuremath{\leftarrow}}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\le}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\ge}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\DeclareUnicodeCharacter{2713}{\checkmark}
+\DeclareUnicodeCharacter{2717}{\ensuremath{\times}}
+\DeclareUnicodeCharacter{2022}{\textbullet}
+\DeclareUnicodeCharacter{00A0}{~}
+\DeclareUnicodeCharacter{200B}{}
+\DeclareUnicodeCharacter{FE0F}{}
+
+% ---- this book
+\usepackage{bm}
+\DeclareUnicodeCharacter{2014}{---}
+\DeclareUnicodeCharacter{2013}{--}
+\DeclareUnicodeCharacter{2019}{'}
+\DeclareUnicodeCharacter{201C}{``}
+\DeclareUnicodeCharacter{201D}{''}
+\setlength{\emergencystretch}{3em}
+\newtcolorbox{eqbox}{enhanced,colback=BFblue!4,colframe=BFblue!40,boxrule=0.5pt,arc=2pt,left=8pt,right=8pt,top=2pt,bottom=4pt,before skip=8pt,after skip=8pt}
+\newcommand{\vlink}[2]{\href{https://youtu.be/\BFvid?t=#1}{\texttt{#2}}}
+\newcommand{\BFvid}{}
+% ---- Evolution book additions
+\BFmakebox{keyidea}{BFteal}{\faKey\ Key idea ---}
+\BFmakebox{correctionbox}{BFviolet}{\faCheckDouble\ Correction ---}
+\BFmakebox{clarifybox}{BFblue}{\faInfoCircle\ Clarification ---}
+\newtcolorbox{claimbox}[1]{enhanced,breakable,colback=BFred!4,colframe=BFred!70,boxrule=0.6pt,arc=3pt,left=8pt,right=8pt,top=12pt,bottom=6pt,fontupper=\small,
+  title={\sffamily\bfseries\faComment[regular]\ \ Claim: #1},coltitle=white,colbacktitle=BFred!70,attach boxed title to top left={xshift=8pt,yshift=-8pt},boxed title style={arc=2pt,boxrule=0pt},before skip=10pt,after skip=4pt}
+\newtcolorbox{responsebox}{enhanced,breakable,colback=BFgreen!4,colframe=BFgreen!70,boxrule=0.6pt,arc=3pt,left=8pt,right=8pt,top=12pt,bottom=6pt,fontupper=\small,
+  title={\sffamily\bfseries\faReply\ \ Response in the video},coltitle=white,colbacktitle=BFgreen!70,attach boxed title to top left={xshift=8pt,yshift=-8pt},boxed title style={arc=2pt,boxrule=0pt},before skip=4pt,after skip=10pt}
+\newtcolorbox{summarybox}{enhanced,breakable,colback=BFnavy!3,colframe=BFnavy,boxrule=1pt,arc=3pt,left=10pt,right=10pt,top=14pt,bottom=8pt,fontupper=\small,
+  title={\sffamily\bfseries\faListUl\ \ Chapter summary},coltitle=white,colbacktitle=BFnavy,attach boxed title to top center={yshift=-9pt},boxed title style={arc=3pt,boxrule=0pt},before skip=12pt,after skip=10pt}
+\usetikzlibrary{decorations.pathreplacing,decorations.pathmorphing,patterns,fit,backgrounds,shapes.symbols,shapes.misc,trees}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2018}{`}
+\DeclareUnicodeCharacter{2026}{\ldots}
+\DeclareUnicodeCharacter{03B1}{\ensuremath{\alpha}}
+\DeclareUnicodeCharacter{03B2}{\ensuremath{\beta}}
+
+\begin{document}
+\frontmatter
+\begin{titlepage}
+\AddToShipoutPictureBG*{\put(0,0){\includegraphics[width=\paperwidth,height=\paperheight]{cover.png}}}
+\null
+\end{titlepage}
+\begin{titlepage}\centering\sffamily
+\vspace*{2.2cm}
+{\fontsize{34}{38}\selectfont\bfseries\color{BFnavy} Evolution\par}\vspace{8pt}
+{\Large\color{BFteal}\bfseries The Complete Course\par}\vspace{14pt}
+{\normalsize\color{BFgray} Natural selection, speciation, the origin of life, beneficial mutations,\\ endogenous retroviruses, and the arguments for and against\par}\vspace{22pt}
+\begin{tikzpicture}[tag/.style={rounded corners=3pt,fill=#1!12,draw=#1,text=#1,font=\sffamily\bfseries\small,minimum width=2.2cm,minimum height=0.8cm}]
+\node[tag=BFteal] at (0,0) {Variation}; \node[tag=BFblue] at (2.7,0) {Selection}; \node[tag=BFamber] at (5.4,0) {Speciation}; \node[tag=BFviolet] at (8.1,0) {Evidence};
+\end{tikzpicture}\par\vspace{10pt}
+{\small\color{BFgray} How life changes, where it came from, and how to weigh the objections\par}
+\vfill
+{\Large\bfseries Arpit Explains\par}\vspace{4pt}
+{\small\color{BFgray} Book edition by Yash Kavaiya\par}\vspace{1.2cm}
+{\footnotesize\color{BFgray} A study book based on the YouTube playlist ``Evolution''\\ by the channel Arpit Explains\\ \url{https://www.youtube.com/playlist?list=PLPMjy9AxmUA4R-Qg5gTuGZhXUcS4y9Dh_}\par}
+\end{titlepage}
+\thispagestyle{empty}
+{\small\null\vfill
+\textbf{Evolution --- The Complete Course}\par
+Based on the YouTube series by Arpit Explains. Book edition written and typeset by Yash Kavaiya.\par\medskip
+This is an independent study book derived from the public videos in the playlist \emph{Evolution} on the YouTube channel \emph{Arpit Explains} (\url{https://www.youtube.com/playlist?list=PLPMjy9AxmUA4R-Qg5gTuGZhXUcS4y9Dh_}). The ideas, arguments and examples presented in the videos belong to their creator. The videos are in Hindi; this book is written in English. Correction and clarification boxes, and any errors introduced in turning spoken videos into a book, are the book editor's.\par\medskip
+Typeset with \LaTeX{} (TeX Gyre Termes and Heros). Diagrams drawn with TikZ and PGFPlots.\par}
+\clearpage
+\chapter*{About This Book}\markboth{About This Book}{}
+Where did we come from? Why are there so many kinds of living things, and why do they fit their surroundings so well? Is there a designer behind it all, or can natural processes explain life, even its origin? These questions are old, and in India they are often argued with passion, on television, on YouTube and in family conversations.
+
+This book follows the fourteen videos of the YouTube playlist \textbf{Evolution} by \textbf{Arpit Explains}, one chapter per video, in playlist order. The early chapters explain how evolution works: natural selection, why monkeys still exist, how new species form, and how sex evolved. The middle chapters turn to the origin of life and to the design argument. The later chapters take up debates and rebuttals, aimed in particular at arguments made by the Vedic scholar Agnivrat Naishthik and by members of the Arya Samaj, and at criticisms of abiogenesis research. They also present two lines of evidence, beneficial mutations and endogenous retroviruses, and close with the question of whether humans are still evolving.
+
+\section*{How the debate chapters are written}
+Several videos are replies to named critics, and the speaker's tone is sometimes sharp. This book keeps the substance and drops the heat. Each objection is stated as fairly as the video allows, in a \emph{Claim} box, followed by the video's answer in a \emph{Response} box. Where the speaker overstates a point, simplifies it until it is no longer accurate, or gets a fact wrong, a \emph{Correction} or \emph{Clarification} box says so and gives the current scientific position. The aim is a book that a reader on either side of the debate can use.
+
+\section*{How each chapter is organised}
+\begin{itemize}
+\item An \textbf{overview}, \textbf{learning objectives} and a \textbf{video box} whose timestamps open the source video where each section's material begins. Timestamps inside the text, such as \texttt{4:07}, are links too.
+\item \textbf{Teaching sections} with bold key terms, TikZ diagrams (trees, timelines, process flows), charts drawn only from numbers stated in the video, tables and illustrations.
+\item \textbf{Questions and answers}, a \textbf{chapter summary}, and \textbf{exercises} with short answers.
+\end{itemize}
+\section*{Reading the callouts}
+\begin{keyidea}{Idea}The load-bearing idea of a section.\end{keyidea}
+\begin{definitionbox}{Term}A term being pinned down.\end{definitionbox}
+\begin{notebox}{Aside}Context, history or a pointer to further reading.\end{notebox}
+\begin{warningbox}{Trap}A common misunderstanding.\end{warningbox}
+\begin{correctionbox}{Fact check}A place where the video gets a fact wrong, with the correct fact.\end{correctionbox}
+\begin{clarifybox}{Nuance}A place where the video simplifies, with the fuller picture.\end{clarifybox}
+\begin{claimbox}{An objection raised by a critic}The objection, stated fairly.\end{claimbox}
+\begin{responsebox}The answer given in the video.\end{responsebox}
+
+\section*{Sources and caption notes}
+Every chapter was written from the \emph{full} transcript of its video, read from start to finish. The videos are spoken in Hindi and have no human-written subtitles. YouTube provides automatic Hindi captions of the original audio for every video. For five videos (Chapters 1, 3, 4, 7 and 11) it also provides an \emph{English auto-dubbed audio track} with its own automatic captions; for those chapters the English dub-track captions were used as the main transcript because they are more readable. For the other nine chapters the only source was the automatic Hindi captions, which were read in full (with a romanised copy as an aid). Numbers, dates and names were checked against the original Hindi captions; where the two disagree, the Hindi original is followed and the box notes the difference. Automatic captions often garble names; where a name could not be confirmed, the book says so rather than guessing. Timestamps refer to the original video.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}rllL@{}}\toprule
+\textbf{Ch.} & \textbf{Video} & \textbf{Length} & \textbf{Transcript source}\\\midrule
+1 & \href{https://youtu.be/hrwg-Azh4po}{\texttt{hrwg-Azh4po}} & 20:09 & Hindi auto-captions (original audio); English auto-captions of YouTube English (auto-dubbed) audio track; YouTube English auto-translation \\
+2 & \href{https://youtu.be/0KslFimi_f4}{\texttt{0KslFimi\_f4}} & 8:19 & Hindi auto-captions (original audio) \\
+3 & \href{https://youtu.be/nImzM_ngEoo}{\texttt{nImzM\_ngEoo}} & 22:39 & Hindi auto-captions (original audio); English auto-captions of YouTube English (auto-dubbed) audio track \\
+4 & \href{https://youtu.be/cHe_NfcuNi0}{\texttt{cHe\_NfcuNi0}} & 17:44 & Hindi auto-captions (original audio); English auto-captions of YouTube English (auto-dubbed) audio track \\
+5 & \href{https://youtu.be/cUCLuya07vk}{\texttt{cUCLuya07vk}} & 33:02 & Hindi auto-captions (original audio) \\
+6 & \href{https://youtu.be/zzDfl6uG2tA}{\texttt{zzDfl6uG2tA}} & 17:04 & Hindi auto-captions (original audio) \\
+7 & \href{https://youtu.be/VzEsYWh7gCI}{\texttt{VzEsYWh7gCI}} & 1:01:19 & Hindi auto-captions (original audio); English auto-captions of YouTube English (auto-dubbed) audio track \\
+8 & \href{https://youtu.be/FlWFqMPQ6bw}{\texttt{FlWFqMPQ6bw}} & 27:14 & Hindi auto-captions (original audio) \\
+9 & \href{https://youtu.be/yppWWMQnkN4}{\texttt{yppWWMQnkN4}} & 27:06 & Hindi auto-captions (original audio) \\
+10 & \href{https://youtu.be/2n-V2e2hjfQ}{\texttt{2n-V2e2hjfQ}} & 13:05 & Hindi auto-captions (original audio) \\
+11 & \href{https://youtu.be/ffB9_Ay7moI}{\texttt{ffB9\_Ay7moI}} & 58:11 & Hindi auto-captions (original audio); English auto-captions of YouTube English (auto-dubbed) audio track \\
+12 & \href{https://youtu.be/OmXBZQ4Oiy8}{\texttt{OmXBZQ4Oiy8}} & 17:13 & Hindi auto-captions (original audio) \\
+13 & \href{https://youtu.be/KLNKH8E51F0}{\texttt{KLNKH8E51F0}} & 12:49 & Hindi auto-captions (original audio) \\
+14 & \href{https://youtu.be/mKILtzaE43Q}{\texttt{mKILtzaE43Q}} & 16:54 & Hindi auto-captions (original audio) \\
+\bottomrule
+\end{tabularx}\end{center}
+\tableofcontents
+\listoffigures
+
+\mainmatter
+\part{How Evolution Works}
+\clearpage
+\input{chapters/01_darwins-theory/chapter.tex}
+\clearpage
+\input{chapters/02_why-still-monkeys/chapter.tex}
+\clearpage
+\input{chapters/03_why-dont-we-see-evolving/chapter.tex}
+\clearpage
+\input{chapters/04_evolution-of-sex/chapter.tex}
+\clearpage
+\part{Origins and Design}
+\clearpage
+\input{chapters/05_origin-of-life/chapter.tex}
+\clearpage
+\input{chapters/06_design-argument/chapter.tex}
+\clearpage
+\part{Evolution Under Debate}
+\clearpage
+\input{chapters/07_reply-to-agnivrat/chapter.tex}
+\clearpage
+\input{chapters/08_is-darwin-wrong/chapter.tex}
+\clearpage
+\part{Evidence from Genes and the Lab}
+\clearpage
+\input{chapters/09_beneficial-mutations/chapter.tex}
+\clearpage
+\input{chapters/10_life-in-the-lab/chapter.tex}
+\clearpage
+\part{Answering the Critics}
+\clearpage
+\input{chapters/11_answering-critics/chapter.tex}
+\clearpage
+\input{chapters/12_abiogenesis-critics/chapter.tex}
+\clearpage
+\part{Deep Evidence and the Future}
+\clearpage
+\input{chapters/13_evidence-in-dna/chapter.tex}
+\clearpage
+\input{chapters/14_still-evolving/chapter.tex}
+\clearpage
+\backmatter
+\input{glossary.tex}
+\end{document}

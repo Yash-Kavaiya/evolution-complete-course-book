@@ -1,0 +1,210 @@
+\chapter{The Biggest Evidence of Evolution Hidden in DNA}\label{ch:13}
+
+\begin{BFoverview}
+When Darwin published his theory, its most controversial part was that humans are not separate from other living things but evolved from shared ancestors. At the time the evidence for human evolution was limited to a few fossils. DNA changed that. This chapter follows the video's explanation of one striking line of DNA evidence for the common ancestry of humans and chimpanzees: \textbf{endogenous retroviruses}, the remains of ancient viral infections written into our genomes. It explains what retroviruses are, how a viral genome becomes a permanent, inherited part of a species' DNA, what common ancestry predicts about where these remains should be found, and why the observed pattern is so hard to explain any other way.
+\end{BFoverview}
+
+\begin{objectivesbox}
+\begin{itemize}[leftmargin=1.2em,itemsep=1pt]
+\item Explain how a retrovirus inserts its genes into a host cell's DNA.
+\item Explain how an infection of an egg or sperm can make a viral genome a permanent part of a species' DNA.
+\item State what the ``fixed species'' and ``common ancestry'' views predict about endogenous retroviruses in humans and chimpanzees.
+\item Use the misprinted-book analogy and a simple probability argument to explain why shared insertion sites point to common ancestry.
+\end{itemize}
+\end{objectivesbox}
+
+%%VIDEOBOX%%
+
+\section{Darwin's Most Controversial Claim}
+When Darwin published his theory, its most controversial part was that humans are not separate from other living things but developed from the same creatures (\vlink{0}{0:00}). This was very hard to accept, because religions gave humans a special status: made by God for a particular purpose, with a special relationship to Him (\vlink{0}{0:00}). If humans came from the same creatures through a process needing no divine intervention, what need is there for God, and why should God have special instructions only for us (\vlink{19}{0:19})? The idea shook belief, and divided those who trusted science and believed humans evolved from those who believed God made humans and all life as they are today (\vlink{37}{0:37}).
+
+\section{From Fossils to DNA}
+When Darwin published, there was little solid evidence on this question: only a few fossils of human ancestors (\vlink{55}{0:55}). Many more fossils were found later, and today thousands of fossils show the timeline and transitions of human evolution (\vlink{73}{1:13}). But a revolutionary turn came with the discovery of DNA's structure by James Watson and Francis Crick. As our understanding of DNA grew, we began to find evidence of human evolution in DNA too (\vlink{91}{1:31}).
+
+\begin{clarifybox}{1953, and others too}
+The captions give ``1950''. Watson and Crick published the double-helix structure of DNA in 1953, using X-ray data from Rosalind Franklin and Maurice Wilkins. DNA itself had been discovered by Friedrich Miescher in 1869, and shown to carry genetic information by Avery, MacLeod and McCarty in 1944.
+\end{clarifybox}
+
+\section{Our Closest Living Relative}
+You probably know that our closest living relatives are chimpanzees, whose DNA matches ours most closely (\vlink{91}{1:31}). But can we say they are our closest relatives just because the DNA matches more (\vlink{109}{1:49})? The video answers with one specific kind of evidence.
+
+\section{DNA as a Historical Record}
+The discovery of DNA opened an entirely new window on the development of life (\vlink{138}{2:18}). DNA tests identify criminals and parents and reveal human ancestry. DNA also helps us understand an organism's evolution and place it correctly in the phylogenetic tree, the tree of life (\vlink{157}{2:37}). Every organism's DNA is a record of its evolutionary history, from which we can find out which organisms it is closely related to and with which it shares a nearest common ancestor (\vlink{157}{2:37}). In the past, some animals were placed next to similar-looking animals based on body structure; DNA testing then showed they were closer to others, despite looking quite different, so their positions had to change (\vlink{175}{2:55}).
+
+\begin{casestudy}{Whales and hippos}
+A famous case: on anatomy alone, whales were hard to place. DNA studies in the 1990s showed that whales are most closely related to hippopotamuses, within the even-toed hoofed mammals. Fossils found in 2001 of early whales with the distinctive ankle bone of that group confirmed it. Chapter~\ref{ch:6} discusses whales further.
+\end{casestudy}
+
+\section{One Line of Evidence}
+DNA provides many lines of evidence for evolution, but the video focuses on one that shows humans and chimpanzees share a common ancestor: at some time in the past, both had the same ancestor, from which branches later evolved into modern chimps and humans (\vlink{211}{3:31}). Just as genetic markers in DNA reveal human ancestry, DNA reveals our relationship with other species (\vlink{229}{3:49}). The evidence discussed here is \textbf{shared viral DNA}: DNA of viral origin that we share with other animals (\vlink{246}{4:06}).
+
+\section{What Retroviruses Do}
+First, what is a retrovirus (\vlink{267}{4:27})? Viruses cannot reproduce on their own, because they lack the machinery for it. They must hijack a living cell, the \textbf{host cell}. Once inside, a virus takes over the cell's machinery and diverts it from its normal work to making copies of the virus (\vlink{285}{4:45}). One way to do this is to insert the viral genetic code into the host's DNA. The cell treats the inserted code as its own and starts making copies of the virus (\vlink{304}{5:04}). When the cell divides, the viral genes become part of the new cell along with its own DNA (\vlink{325}{5:25}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=0.4cm and 0.55cm,box/.style={BFcard,text width=2.3cm,font=\sffamily\scriptsize,minimum height=1.5cm}]
+\node[box,draw=BFred,fill=BFred!6] (a) {\textbf{1. Enter}\\virus with an RNA genome enters a cell};
+\node[box,draw=BFamber,fill=BFamber!8,right=of a] (b) {\textbf{2. Copy}\\reverse transcriptase makes DNA from viral RNA};
+\node[box,draw=BFnavy,fill=BFnavy!6,right=of b] (c) {\textbf{3. Insert}\\integrase splices the viral DNA into a chromosome};
+\node[box,draw=BFteal,fill=BFteal!8,right=of c] (d) {\textbf{4. Hijack}\\the cell reads viral genes and makes new viruses};
+\draw[BFarrow] (a) -- (b); \draw[BFarrow] (b) -- (c); \draw[BFarrow] (c) -- (d);
+\begin{scope}[yshift=-2.4cm,xshift=1.2cm]
+\fill[BFteal!25] (0,0) rectangle (9.2,0.36); \fill[BFred] (4.0,0) rectangle (5.5,0.36);
+\node[font=\sffamily\scriptsize,text=BFnavy,anchor=east] at (-0.1,0.18) {host chromosome};
+\node[font=\sffamily\scriptsize,text=BFred,anchor=north] at (4.75,-0.05) {viral DNA (provirus)};
+\end{scope}
+\end{tikzpicture}
+\caption[How a retrovirus writes itself into DNA]{\textbf{How a retrovirus writes itself into DNA} (simplified). HIV is a familiar modern example.}\label{fig:13-retro}
+\end{figure}
+
+\section{When Sex Cells Are Infected}
+Our bodies, like those of other animals, contain many kinds of cells, and each virus can infect only certain kinds (\vlink{325}{5:25}). Most modern retroviruses of mammals infect white blood cells. In rare cases, a retrovirus manages to infect sex cells, a sperm or an egg (\vlink{343}{5:43}). If an infected sperm or egg is fertilised and a child is born, the retrovirus genome is present in every cell of the child's body. When that child grows up and has children, the retrovirus is in every cell of theirs as well. The retrovirus has become a permanent part of the organism's DNA, for as long as the lineage continues (\vlink{362}{6:02}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm,y=1cm,p/.style={circle,draw=BFnavy,thick,minimum size=0.55cm},c/.style={p,fill=BFred!35}]
+\node[p] (f) at (0,0) {}; \node[c] (m) at (1.6,0) {}; \draw[BFnavy,thick] (f) -- (m);
+\node[font=\sffamily\scriptsize,text=BFred,anchor=west] at (2.1,0.25) {retrovirus infects an egg};
+\draw[BFnavy,thick] (0.8,0) -- (0.8,-0.8) -- (-0.8,-0.8) -- (-0.8,-1.1); \draw[BFnavy,thick] (0.8,-0.8) -- (2.4,-0.8) -- (2.4,-1.1);
+\node[c] (k1) at (-0.8,-1.4) {}; \node[c] (k2) at (2.4,-1.4) {};
+\node[font=\sffamily\scriptsize,text=BFgray,anchor=west] at (3.2,-1.4) {child: viral DNA in every cell};
+\draw[BFnavy,thick] (-0.8,-1.7) -- (-0.8,-2.3) -- (-1.6,-2.3) -- (-1.6,-2.6); \draw[BFnavy,thick] (-0.8,-2.3) -- (0,-2.3) -- (0,-2.6);
+\draw[BFnavy,thick] (2.4,-1.7) -- (2.4,-2.3) -- (1.6,-2.3) -- (1.6,-2.6); \draw[BFnavy,thick] (2.4,-2.3) -- (3.2,-2.3) -- (3.2,-2.6);
+\foreach \x in {-1.6,0,1.6} \node[c] at (\x,-2.9) {}; \node[p] at (3.2,-2.9) {};
+\node[font=\sffamily\scriptsize,text=BFgray,anchor=west] at (3.7,-2.9) {grandchildren: half inherit it on average};
+\node[font=\sffamily\scriptsize,text=BFgray,align=left,anchor=west] at (3.7,-3.7) {over many generations it may drift to be\\carried by \textbf{every} member of the species};
+\end{tikzpicture}
+\caption[An infection becomes an inheritance]{\textbf{An infection becomes an inheritance} (schematic). Once in the germline, the viral DNA is passed on like any other gene. When every member of a species carries it, it is said to be \emph{fixed}.}\label{fig:13-germ}
+\end{figure}
+
+\section{Endogenous Retroviruses}
+Does a virus in the DNA cause problems for the organism? Yes, but in some cases the immune system manages to control it, and later mutations can completely shut down the retrovirus genes (\vlink{385}{6:25}). The viral genome then remains in the DNA as a non-coding region, acting like a large mutation, which may be beneficial, harmful or neutral (\vlink{402}{6:42}). Once a retrovirus genome becomes a permanent part of DNA, scientists call it an \textbf{endogenous retrovirus} (ERV): a retrovirus that does not come from outside but is already present in the genes (\vlink{420}{7:00}). Every animal's DNA includes thousands of ERVs, but there is no need to worry: over time they have mutated so much that they no longer function (\vlink{420}{7:00}).
+
+\begin{notebox}{How much of us is viral}
+About 8\% of the human genome consists of endogenous retroviruses and their fragments, around 100,000 pieces, compared with about 1--2\% that codes for proteins. A few have been put to use: the protein syncytin, needed to form the human placenta, comes from an ancient retroviral envelope gene.
+\end{notebox}
+
+\section{How We Know They Were Viruses}
+Someone might ask how we know these sequences really are retrovirus genomes. Perhaps they perform some function scientists do not yet understand (\vlink{438}{7:18}). Geneticists identify viral sequences by the distinctive genes that retroviruses carry (\vlink{456}{7:36}). In one experiment, a sequence found in human DNA was reconstructed in the lab, and within a few steps it became a fully functional retrovirus that infected cells and began making viruses (\vlink{456}{7:36}). This proves that these sequences are endogenous virus genomes that once infected one of our ancient ancestors (\vlink{474}{7:54}).
+
+\begin{clarifybox}{The ``Phoenix'' virus}
+In 2006, French researchers (Dewannieux and colleagues) compared copies of the HERV-K family scattered through the human genome, each damaged by different mutations, and reconstructed the original sequence. The resulting virus, nicknamed ``Phoenix'', could infect cells in culture, though only weakly. Each ERV also has the hallmark structure of a retrovirus: \emph{gag}, \emph{pol} and \emph{env} genes flanked by long terminal repeats.
+\end{clarifybox}
+
+\section{The Prediction}
+How does this prove common ancestry? It is simple (\vlink{492}{8:12}). If chimps and humans had no common ancestor, and had existed as they are from the beginning (the \textbf{fixed species} view), the ERVs in their DNA would be different and found at different locations. If the two species were not related, their ancestors could not have been infected by the same virus at the same time with the virus inserting itself at the same location (\vlink{510}{8:30}). But if chimps and humans share a common ancestor, as many studies indicate, we should find some ERVs at the same specific locations in both genomes (\vlink{528}{8:48}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\begin{scope}
+\node[font=\sffamily\bfseries\small,text=BFred] at (2.3,1.6) {If species were created separately};
+\foreach \y/\n/\a/\b in {0.8/Human/1.2/5.8,0.1/Chimp/3.1/7.0} {
+  \node[font=\sffamily\scriptsize,text=BFnavy,anchor=east] at (-0.1,\y) {\n};
+  \fill[BFteal!25] (0,\y-0.15) rectangle (8,\y+0.15);
+  \fill[BFred] (\a,\y-0.15) rectangle ++(0.5,0.3); \fill[BFred] (\b,\y-0.15) rectangle ++(0.5,0.3);}
+\node[font=\sffamily\scriptsize,text=BFgray] at (4,-0.45) {ERVs at unrelated positions};
+\end{scope}
+\begin{scope}[yshift=-2.6cm]
+\node[font=\sffamily\bfseries\small,text=BFgreen] at (2.3,1.6) {If they share an ancestor};
+\foreach \y/\n in {0.8/Human,0.1/Chimp} {
+  \node[font=\sffamily\scriptsize,text=BFnavy,anchor=east] at (-0.1,\y) {\n};
+  \fill[BFteal!25] (0,\y-0.15) rectangle (8,\y+0.15);
+  \fill[BFred] (1.6,\y-0.15) rectangle ++(0.5,0.3); \fill[BFred] (4.4,\y-0.15) rectangle ++(0.5,0.3);}
+\fill[BFamber] (6.5,0.65) rectangle ++(0.5,0.3); \fill[BFblue] (2.9,-0.05) rectangle ++(0.5,0.3);
+\node[font=\sffamily\scriptsize,text=BFgray,align=center] at (4,-0.6) {most ERVs at identical positions (red); a few unique to each (amber, blue)};
+\end{scope}
+\end{tikzpicture}
+\caption[Two predictions]{\textbf{Two predictions.} Separate origins predict unrelated ERV positions. Common ancestry predicts mostly shared positions, plus a few insertions that happened after the lineages split.}\label{fig:13-predict}
+\end{figure}
+
+\section{A Long History of Infections}
+Life on Earth has a long history, going back about 4 billion years, during which it developed into many forms (\vlink{528}{8:48}). The video traces mammals back some 200--250 million years to a mouse-like animal, and places the common ancestor of chimps and humans about 6 million years ago (\vlink{548}{9:08}). Over this long history, viruses repeatedly infected living things. Where infected animals survived and reproduced, the retrovirus genomes became part of the DNA of later generations (\vlink{566}{9:26}). So the common ancestor of chimps and humans carried many ERVs inherited from the past. When its descendants split into the ancestors of chimps and of humans, they carried those ERVs too (\vlink{584}{9:44}). Later, on the way to modern chimps and humans, each lineage was infected by different retroviruses at different times; these should be found in only one species (\vlink{603}{10:03}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[BFnavy,line width=1.6pt] (3,0) -- (3,1.2);
+\draw[BFnavy,line width=1.6pt] (3,1.2) -- (0.5,4); \draw[BFnavy,line width=1.6pt] (3,1.2) -- (4.6,2.6);
+\draw[BFnavy,line width=1.6pt] (4.6,2.6) -- (3.4,4); \draw[BFnavy,line width=1.6pt] (4.6,2.6) -- (5.8,4);
+\node[font=\sffamily\scriptsize\bfseries,text=BFnavy,anchor=south] at (0.5,4.05) {Gorilla};
+\node[font=\sffamily\scriptsize\bfseries,text=BFnavy,anchor=south] at (3.4,4.05) {Chimpanzee};
+\node[font=\sffamily\scriptsize\bfseries,text=BFnavy,anchor=south] at (5.8,4.05) {Human};
+\fill[BFred] (3,0.6) circle (4pt); \node[font=\sffamily\scriptsize,text=BFred,anchor=west] at (3.2,0.5) {A: shared by all three};
+\fill[BFamber] (3.9,1.95) circle (4pt); \node[font=\sffamily\scriptsize,text=BFamber!80!black,anchor=west] at (4.1,1.85) {B: chimp + human only};
+\fill[BFgreen] (5.3,3.4) circle (4pt); \node[font=\sffamily\scriptsize,text=BFgreen,anchor=west] at (5.5,3.3) {C: human only};
+\fill[BFblue] (3.8,3.5) circle (4pt); \node[font=\sffamily\scriptsize,text=BFblue,anchor=east] at (3.6,3.4) {D: chimp only};
+\node[font=\sffamily\scriptsize,text=BFgray,anchor=north] at (3,-0.05) {older};
+\end{tikzpicture}
+\caption[Reading the tree from viral scars]{\textbf{Reading the tree from viral scars} (schematic). An insertion is inherited by every species descended from the infected ancestor. The ERVs found in real genomes fit this nested, tree-like pattern.}\label{fig:13-tree}
+\end{figure}
+
+\begin{clarifybox}{The mammal timeline}
+The captions are unclear here. Mammals appeared about 200--225 million years ago from small, shrew- or mouse-like ancestors; the last common ancestor of all living placental mammals is usually dated around 70--100 million years ago. Estimates for the chimp--human split range from about 6 to 7 million years ago.
+\end{clarifybox}
+
+\section{What We Find}
+If you have followed this far, it is not hard to see what similar ERV sequences at exact matching locations would mean: at some time in the past, the two species had a common ancestor (\vlink{621}{10:21}). And this is what we find. Studying human and chimpanzee DNA, we find not one or ten but hundreds of ERVs at exactly the same places in both genomes, while the video says six insertions are found only in humans and three only in chimps (\vlink{642}{10:42}).
+
+\begin{clarifybox}{The real counts}
+The ``six'' and ``three'' figures in the video probably come from a study of one particular ERV family. Across the whole genome, the numbers are far larger: the great majority of the human genome's tens of thousands of ERV insertions are found at the same positions in chimpanzees, and a smaller number are unique to one species. For example, about 100 HERV-K insertions are specific to humans. The pattern, mostly shared with a few unique to each, is exactly as the video describes.
+\end{clarifybox}
+
+\section{Could It Be a Coincidence?}
+Someone might say: perhaps the ancestors of chimps and humans were infected by the same retrovirus at the same time (\vlink{642}{10:42}). That could certainly happen, but then the sequences would not be found at the exact same places in the DNA (\vlink{660}{11:00}). Imagine a book of ten million pages being printed, and a page from another book accidentally inserted somewhere in the middle. With ten million pages, it could be inserted anywhere. But if two books are found with that page inserted at exactly the same place, clearly they were printed at the same time in the same press (\vlink{660}{11:00}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \yy/\n in {0/Copy 1,-1.1/Copy 2} {
+  \node[font=\sffamily\scriptsize,text=BFnavy,anchor=east] at (-0.2,\yy+0.3) {\n};
+  \foreach \i in {0,...,15} \draw[BFgray,fill=white] (\i*0.55,\yy) rectangle ++(0.45,0.6);
+  \draw[BFred,fill=BFred!35,thick] (9*0.55,\yy) rectangle ++(0.45,0.6);}
+\node[font=\sffamily\scriptsize,text=BFred,anchor=west] at (9.0,-0.25) {stray page at page 9\,412,077 in both};
+\node[font=\sffamily\scriptsize,text=BFgray,align=center] at (4.3,-1.65) {$\Rightarrow$ both copies came from the same print run};
+\end{tikzpicture}
+\caption[The misprinted book]{\textbf{The misprinted book}, the video's analogy. A stray page at the identical place in two copies reveals a common origin, just as an ERV at the identical place in two genomes does.}\label{fig:13-book}
+\end{figure}
+
+\section{The Probability}
+If we calculate the probability of a single retrovirus inserting at exactly the same place in the DNA of both species, it is about one in ten million. If we calculate the probability for only 12 retroviruses, the number becomes larger than the number of atoms in the universe (\vlink{705}{11:45}). And, as the video said, there are hundreds of such insertions testifying that chimps and humans share a common ancestor (\vlink{705}{11:45}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.85\linewidth,height=5cm,xlabel={\sffamily\small number of shared insertions},ylabel={\sffamily\small odds against coincidence (log$_{10}$)},
+  xmin=0,xmax=13,ymin=0,ymax=95,xtick={1,2,4,6,8,10,12},tick label style={font=\sffamily\scriptsize},axis lines=left]
+\addplot[BFnavy,line width=1.4pt,mark=*] coordinates {(1,7) (2,14) (4,28) (6,42) (8,56) (10,70) (12,84)};
+\draw[BFred,densely dashed,thick] (axis cs:0,80) -- (axis cs:13,80) node[pos=0.02,anchor=south west,font=\sffamily\scriptsize,text=BFred] {atoms in the observable universe ($\sim$10$^{80}$)};
+\end{axis}
+\end{tikzpicture}
+\caption[Multiplying the odds]{\textbf{Multiplying the odds}, using the video's figure of 1 in 10 million per insertion. Twelve independent coincidences give odds of about 1 in 10$^{84}$.}\label{fig:13-odds}
+\end{figure}
+
+\begin{clarifybox}{Is the one-in-ten-million figure fair}
+Retroviruses do not insert completely at random: some favour particular kinds of DNA, such as active genes, so the true odds of two independent insertions at the same spot are higher than a simple calculation suggests. Even so, independent insertions at the identical base-pair position are rare. And the strongest point is not the arithmetic but the \emph{pattern}: shared insertions are nested exactly as the family tree from anatomy and other DNA evidence predicts (Figure~\ref{fig:13-tree}), never in conflicting combinations.
+\end{clarifybox}
+
+\section*{Questions and Answers}
+\begin{qabox}{What is an endogenous retrovirus?}
+The remains of a retrovirus that infected an egg or sperm long ago, so that its DNA was inherited by later generations. About 8\% of our genome is made of them.
+\end{qabox}
+\begin{qabox}{Why do shared ERV positions imply common ancestry?}
+Insertion sites are effectively random among billions of positions. Finding the same insertion at the same spot in two species is best explained by one infection in a shared ancestor.
+\end{qabox}
+\begin{qabox}{Why are some ERVs found only in humans?}
+They were inserted after the human and chimpanzee lineages split about 6--7 million years ago, so only the human line inherited them.
+\end{qabox}
+
+\begin{summarybox}
+\begin{itemize}[leftmargin=1.2em,itemsep=2pt]
+\item Darwin's claim that humans share ancestry with other animals was controversial, and DNA has since added strong evidence.
+\item Retroviruses insert their genes into host DNA. If an egg or sperm is infected, the insertion becomes inherited: an endogenous retrovirus.
+\item ERVs make up about 8\% of our genome; their viral origin is shown by their structure and by a reconstructed virus.
+\item Separate creation predicts unrelated ERV positions; common ancestry predicts shared positions plus a few unique ones.
+\item Humans and chimps share most of their ERVs at identical positions, nested in the pattern the family tree predicts.
+\end{itemize}
+\end{summarybox}
+
+\section*{Exercises}
+\begin{enumerate}[leftmargin=1.6em]
+\item Explain why a retrovirus that infects only white blood cells cannot become an endogenous retrovirus.
+\item An ERV is found at the same position in humans, chimpanzees and gorillas, but not in orangutans. What does this tell you about when the insertion happened?
+\item In the book analogy, what do the pages, the stray page and the print run correspond to?
+\end{enumerate}
+\textbf{Short answers.} (1) White blood cells are body cells; their DNA is not passed to children. (2) The insertion happened in the common ancestor of the three after the orangutan lineage split off. (3) Pages are positions in the genome, the stray page is the viral insertion, and the print run is the shared ancestral genome.

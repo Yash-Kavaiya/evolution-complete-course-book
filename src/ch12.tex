@@ -1,0 +1,203 @@
+\chapter{Answering the Critics of Abiogenesis}\label{ch:12}
+
+\begin{BFoverview}
+Science has answered many questions, but how life began is still not fully solved. Where understanding is incomplete, arguments for a creator often appear. This chapter follows the video's examination of the most common arguments against \textbf{abiogenesis}, the origin of life from non-living chemistry, including those of the synthetic organic chemist James Tour, whose videos are popular among people who reject it on religious grounds. The arguments are about the improbability of proteins, the ``handedness'' of biological molecules, the second law of thermodynamics, the demand that scientists build a cell, Tour's authority to judge the field, and the claim that the field has made no progress since the Miller--Urey experiment.
+\end{BFoverview}
+
+\begin{objectivesbox}
+\begin{itemize}[leftmargin=1.2em,itemsep=1pt]
+\item Explain why the ``probability of a protein'' argument assumes things that need not be true of early life.
+\item Define chirality and describe research addressing how life came to use one handedness.
+\item Explain why life does not violate the second law of thermodynamics.
+\item Explain why ``build a living cell in the lab'' is not the goal or the test of abiogenesis research.
+\item Evaluate arguments from authority, and summarise the progress made since 1952.
+\end{itemize}
+\end{objectivesbox}
+
+%%VIDEOBOX%%
+
+\section{An Open Question}
+Over time science has answered many of our questions, but some still have no definite answer; one is how life began (\vlink{0}{0:00}). In recent decades we have made great progress in understanding life at the molecular level, synthesised many biomolecules in the lab, and discovered how the molecules needed for life could have formed on Earth. But the steps by which a living cell first came into being are still a puzzle (\vlink{19}{0:19}). Wherever our understanding of a natural phenomenon is weak, someone brings in a theory of God. Many religious apologists and supporters of intelligent design argue that life could not have begun without an intelligent creator, the main argument being that a living cell is too complex to arise through any unguided natural process (\vlink{35}{0:35}).
+
+\section{James Tour and the Critics}
+James Tour, a synthetic organic chemist, has many YouTube videos questioning abiogenesis research and arguing that life could not have begun through natural causes (\vlink{53}{0:53}). He is popular among those who reject abiogenesis for religious reasons, and his arguments are used to bring in the God hypothesis and advance a religious agenda (\vlink{70}{1:10}). The video examines common arguments against abiogenesis together with some of Tour's, to see how valid the objections are (\vlink{87}{1:27}).
+
+\begin{notebox}{Who James Tour is}
+James Tour is a professor of chemistry at Rice University, known for work in nanotechnology, including ``nanocars'' and graphene research. He is a self-described Messianic Jew and has signed the Discovery Institute's ``Dissent from Darwinism'' statement, while saying he does not endorse a specific alternative. His public criticism of origin-of-life research has led to well-publicised debates with researchers in the field.
+\end{notebox}
+
+\section{The Complexity Argument}
+One argument is that a cell is so complex that it could not have formed in nature by natural causes alone, and that even the cell's parts are extremely complex (\vlink{115}{1:55}). There are really two challenges: forming those complex biomolecules, and arranging them correctly in a cell (\vlink{115}{1:55}).
+
+\section{The Odds Against a Protein}
+The example most often given for the first challenge is the formation of proteins from amino acids. Critics say that amino acids arranging themselves into a protein in nature is impossible (\vlink{133}{2:13}). Every protein is built from a particular sequence of amino acids, chosen from about 20 kinds and joined in a specific order, just as a sentence needs letters in the right order; one mistake can spoil it (\vlink{167}{2:47}). For a sequence of 100 amino acids drawn from 20, the video states the probability as $2 \times 10^{-100}$, practically impossible by random arrangement (\vlink{184}{3:04}). On this basis some use the analogy of monkeys at typewriters: millions of monkeys typing for millions of years could not produce a minute of Shakespeare (\vlink{204}{3:24}).
+
+\begin{correctionbox}{The number is even smaller}
+For one specific sequence of 100 amino acids chosen from 20, the probability is $(1/20)^{100} \approx 8 \times 10^{-131}$, not $2 \times 10^{-100}$ as the captions give. The difference does not affect the argument: the replies below are about the assumptions behind the calculation, not the arithmetic.
+\end{correctionbox}
+
+\section{What the Calculation Assumes}
+Such arguments have several flaws (\vlink{204}{3:24}). The proteins discussed are highly evolved ones found in life today, often over 100 amino acids long. A protein need not be that long. A protein can form from a sequence of just 10 amino acids, as scientists showed in 2004, and a 2015 study made a working protein from a 26-unit sequence of just two kinds of amino acid (\vlink{221}{3:41}). Long sequences are not essential (\vlink{239}{3:59}). Nor is one specific sequence required. Some of today's proteins are complex because natural selection has refined the best sequences over billions of years; the first proteins need not have been complex (\vlink{258}{4:18}). At first, random sequences of amino acids would have formed countless proteins. Those useful for some function of life would have spread faster in the population, and random mutation and selection then improved them (\vlink{275}{4:35}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.86\linewidth,height=5.2cm,xbar,bar width=10pt,xmode=log,log origin=infty,xmin=1e-135,xmax=1,
+  symbolic y coords={L10,L26,L100},ytick={L10,L26,L100},yticklabels={{10 units, 20 kinds},{26 units, 2 kinds},{100 units, 20 kinds}},
+  tick label style={font=\sffamily\scriptsize},xlabel={\sffamily\small chance of one specific sequence (log scale)},
+  nodes near coords,point meta=explicit symbolic,nodes near coords style={font=\sffamily\scriptsize,anchor=west},axis lines*=left,enlarge y limits=0.3]
+\addplot[fill=BFamber!70,draw=BFamber] coordinates {(1e-13,L10) [$\sim$10$^{-13}$] (1.5e-8,L26) [$\sim$10$^{-8}$] (8e-131,L100) [$\sim$10$^{-130}$]};
+\end{axis}
+\end{tikzpicture}
+\caption[How the odds depend on the assumptions]{\textbf{How the odds depend on the assumptions} (our calculation). Short chains or simple alphabets make a given sequence vastly more likely; and since many different sequences can do the same job, the real odds of finding \emph{some} working sequence are much higher still.}\label{fig:12-odds}
+\end{figure}
+
+\begin{clarifybox}{The studies behind the numbers}
+The 2004 result is probably ``chignolin'', a 10-amino-acid peptide designed by Japanese researchers that folds into a stable shape on its own. The video does not identify the 2015 study precisely. More broadly, experiments that screen random protein libraries (for example Keefe and Szostak, 2001) have found functional proteins at frequencies of about one in $10^{11}$, enormously more often than the ``one specific sequence'' calculation suggests.
+\end{clarifybox}
+
+\section{Handedness of Life's Molecules}
+Some opponents cite the \textbf{chirality} of biomolecules to argue that they are too complex to form in nature (\vlink{293}{4:53}). Some organic molecules have handedness: the same chemical formula, but bonded in a way that gives left-handed and right-handed forms (\vlink{293}{4:53}). Living organisms use only one handedness: left-handed amino acids and right-handed sugars (\vlink{313}{5:13}). This choice seems to add to the complexity, because when such molecules are made in the lab, both forms appear in a 50--50 mixture, and both would have formed in nature at the start of life too (\vlink{331}{5:31}). So how did molecules of one handedness come together randomly and become part of life (\vlink{348}{5:48})?
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[atom/.style={circle,draw=BFnavy,fill=#1,minimum size=0.5cm,inner sep=0,font=\sffamily\tiny}]
+\begin{scope}
+\node[atom=BFgray!30] (c) at (0,0) {C};
+\node[atom=BFred!25] (a) at (-1.1,0.6) {COOH}; \node[atom=BFblue!25] (b) at (1.1,0.6) {NH$_2$};
+\node[atom=BFamber!25] (d) at (-0.6,-1.0) {CH$_3$}; \node[atom=white] (e) at (0.6,-1.0) {H};
+\foreach \n in {a,b,d,e} \draw[BFnavy,thick] (c) -- (\n);
+\node[font=\sffamily\scriptsize\bfseries,text=BFteal] at (0,1.4) {L-alanine (used by life)};
+\end{scope}
+\draw[BFgray,dashed,thick] (2.5,-1.4) -- (2.5,1.6); \node[font=\sffamily\scriptsize,text=BFgray,rotate=90] at (2.75,0.1) {mirror};
+\begin{scope}[xshift=5cm]
+\node[atom=BFgray!30] (c) at (0,0) {C};
+\node[atom=BFred!25] (a) at (1.1,0.6) {COOH}; \node[atom=BFblue!25] (b) at (-1.1,0.6) {NH$_2$};
+\node[atom=BFamber!25] (d) at (0.6,-1.0) {CH$_3$}; \node[atom=white] (e) at (-0.6,-1.0) {H};
+\foreach \n in {a,b,d,e} \draw[BFnavy,thick] (c) -- (\n);
+\node[font=\sffamily\scriptsize\bfseries,text=BFgray] at (0,1.4) {D-alanine (mirror form)};
+\end{scope}
+\end{tikzpicture}
+\caption[Chirality]{\textbf{Chirality} (schematic, flattened). Two molecules with the same atoms that are mirror images, like left and right hands, cannot be superimposed. Life's proteins use almost exclusively L-amino acids.}\label{fig:12-chiral}
+\end{figure}
+
+\section{Joyce's Problem}
+Chirality became a big problem in experiments by the biochemist Gerald Joyce and colleagues (\vlink{348}{5:48}). When they added some left-handed molecules to a solution of right-handed RNA building blocks, the whole reaction stopped (\vlink{369}{6:09}). If RNA chemistry cannot work in a mixed solution, that is a major problem for the start of life on Earth (\vlink{369}{6:09}).
+
+\begin{clarifybox}{Date}
+The captions give 1980 for this experiment. Joyce and colleagues' well-known paper on ``enantiomeric cross-inhibition'', showing that mirror-image building blocks block RNA copying, was published in \emph{Nature} in 1984.
+\end{clarifybox}
+
+\section{Ways to One Hand}
+Making molecules of a single handedness (\textbf{homochiral} molecules) is difficult but not impossible (\vlink{386}{6:26}). Life does it with proteins, but such complex catalysts would have been hard to come by at the start. Recently, though, scientists have found several ways these molecules could have formed on the early Earth (\vlink{386}{6:26}). For example, heterogeneous catalysis on minerals in tidal pools could produce homochiral molecules, and amino acids found in meteorites show a higher percentage of one handedness, though most scientists believe this alone could not make much difference (\vlink{404}{6:44}).
+
+\section{A Ribozyme That Ignores the Mixture}
+The best answer has come from research in recent years showing that starting life's chemistry may not need a homochiral solution at all (\vlink{423}{7:03}). In a study published in 2014, researchers evolved an RNA enzyme from a random mixture of building blocks in just 16 rounds that works without a homochiral solution (\vlink{423}{7:03}). It could copy molecules of one handedness out of a mixed solution, and improved at this with every round (\vlink{441}{7:21}). So chirality is no barrier to the start of life: a mixed solution can produce RNA enzymes that copy molecules of one handedness (\vlink{441}{7:21}). At the start, molecules of both handedness may have developed, until some advantageous mutation in one kind let it outcompete the other, which is why life today shows one handedness (\vlink{459}{7:39}).
+
+\begin{correctionbox}{A ribozyme, not a ribosome}
+The captions call the evolved molecule a ``ribosome''. It was a \textbf{ribozyme}, an RNA molecule that acts as an enzyme (the ribosome is the cell's much larger protein-making machine). The study, by Jonathan Sczepanski and Gerald Joyce (\emph{Nature}, 2014), produced a ``cross-chiral'' ribozyme: made of right-handed (D-) RNA, it joined together left-handed (L-) RNA pieces on an L-RNA template, and was not blocked by the presence of both forms.
+\end{correctionbox}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=0.5cm and 0.8cm]
+\node[BFcard,draw=BFgray,fill=BFgray!6,text width=3.1cm,font=\sffamily\scriptsize] (a) {\textbf{Random pool}\\$\sim$10$^{15}$ D-RNA sequences};
+\node[BFcard,draw=BFamber,fill=BFamber!8,text width=3.1cm,font=\sffamily\scriptsize,right=of a] (b) {\textbf{Select}\\keep sequences that join L-RNA pieces};
+\node[BFcard,draw=BFteal,fill=BFteal!8,text width=3.1cm,font=\sffamily\scriptsize,right=of b] (c) {\textbf{Copy and mutate}\\repeat for 16 rounds};
+\node[BFcard,draw=BFgreen,fill=BFgreen!8,text width=10.9cm,font=\sffamily\scriptsize,below=0.6cm of b] (d) {\textbf{Result:} a D-RNA enzyme that builds L-RNA in a mixed (racemic) solution, improving round by round};
+\draw[BFarrow] (a) -- (b); \draw[BFarrow] (b) -- (c); \draw[BFarrow] (c.south) |- (d.east);
+\draw[BFarrow,dashed] (c.north) to[bend right=25] node[BFedge,above]{next round} (a.north);
+\end{tikzpicture}
+\caption[Evolving a cross-chiral ribozyme]{\textbf{Evolving a cross-chiral ribozyme} (simplified from Sczepanski and Joyce, 2014).}\label{fig:12-ribozyme}
+\end{figure}
+
+\section{The Second Law of Thermodynamics}
+Some people claim that life arising naturally violates the \textbf{second law of thermodynamics} (\vlink{477}{7:57}). The second law says that in a closed system, entropy must increase with every event. Entropy means disorder: in a closed system, disorder should increase. Yet during the origin of life, they argue, things move from disorder to order (\vlink{495}{8:15}). Those who claim this do not understand the law (\vlink{512}{8:32}). It speaks of a \emph{closed} system, one with no contact with the outside. Life is not a closed system: it takes in energy from outside and uses it to build and maintain order (\vlink{529}{8:49}). Building and maintaining that order increases total entropy, because life also radiates a great deal of energy (\vlink{548}{9:08}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\shade[ball color=BFamber!70] (0,0) circle (0.8); \node[font=\sffamily\scriptsize\bfseries,text=BFnavy] at (0,-1.1) {Sun};
+\shade[ball color=BFblue!40] (5,0) circle (0.9); \node[font=\sffamily\scriptsize\bfseries,text=BFnavy] at (5,-1.2) {Earth (with life)};
+\foreach \y in {-0.4,0,0.4} \draw[BFamber,line width=1.4pt,-{Stealth}] (0.9,\y) -- (4.0,\y);
+\node[font=\sffamily\scriptsize,text=BFamber!80!black,align=center] at (2.45,0.75) {high-quality energy in\\(visible light)};
+\foreach \a in {-30,0,30} \draw[BFred,thick,decorate,decoration={snake,amplitude=1.5pt,segment length=5pt},-{Stealth}] (5,0) ++(\a:1.0) -- ++(\a:1.6);
+\node[font=\sffamily\scriptsize,text=BFred,align=left,anchor=west] at (7.7,0) {low-quality heat out\\(infrared): total\\entropy increases};
+\node[font=\sffamily\scriptsize,text=BFteal,align=center] at (5,1.4) {local order (cells, organisms)};
+\end{tikzpicture}
+\caption[Life and the second law]{\textbf{Life and the second law.} Earth is an open system. Life builds local order using sunlight (or chemical energy), and exports more disorder as heat than it creates in order.}\label{fig:12-entropy}
+\end{figure}
+
+\section{``Then Build a Cell''}
+Some people say: if you have solved the problem of life's origin, or are close, why doesn't a scientist build a living cell in the lab? Until that happens, they say, we cannot accept that life can arise from non-living material (\vlink{548}{9:08}). James Tour, who is also an organic chemist, says science is nowhere near understanding life. He says we cannot yet make the complex biomolecules inside a living cell in the lab, and even if we could, we could not assemble them so that life results (\vlink{566}{9:26}).
+
+\section{Is Tour an Authority Here?}
+Because Tour is a reputed scientist, many critics quote him as an authority to support their side (\vlink{583}{9:43}). He is a successful scientist who has done good work in technology, but that does not make him an authority on abiogenesis (\vlink{625}{10:25}). He argues that, as an organic chemist, and since life is made of organic molecules, he understands it well and has every right to speak. The speaker disagrees: it is as if a particle physicist claimed the right to speak on every field of science, since everything is made of particles (\vlink{643}{10:43}). Abiogenesis is a multidisciplinary field involving molecular biology and much else, and being an organic chemist alone does not confer authority. The speaker adds that a lack of understanding of basic biological principles shows in Tour's arguments (\vlink{660}{11:00}).
+
+\begin{definitionbox}{Argument from authority}
+Accepting a claim because of who says it rather than the evidence for it. Expert opinion is a reasonable guide within the expert's own field, but expertise in one field does not transfer automatically to another. And in science, even true experts are judged by their evidence, as Chapter~\ref{ch:7} also stresses.
+\end{definitionbox}
+
+\section{We Can Make Biomolecules}
+Tour's first claim, that we cannot make complex biomolecules in the lab, is quite wrong (\vlink{679}{11:19}). We gained this ability long ago: we can make not only DNA but proteins, and understand the process so well that we have built machines for it. Type a sequence into a machine and it assembles it (\vlink{679}{11:19}). We have even placed machine-made DNA in a bacterium, where it worked like natural DNA (\vlink{696}{11:36}).
+
+\begin{clarifybox}{Context}
+Tour's claim concerns making these molecules \emph{under plausible early-Earth conditions without a chemist's guidance}, not in a modern laboratory with purified reagents. The speaker's point is that the molecules themselves are not beyond chemistry; the open research question, which the following sections address, is which natural settings could have produced them.
+\end{clarifybox}
+
+\section{Nature Does Not Assemble Cells Either}
+The demand to assemble biomolecules into a living cell is misplaced, because nature does not do it either (\vlink{715}{11:55}). Every living cell comes from another living cell; nature does not gather molecules from here and there and assemble them. Every cell contains the information for building a cell, and the right information coded in DNA can build a living cell (\vlink{715}{11:55}). So the real question is where DNA's information came from (\vlink{734}{12:14}). Information does not suddenly appear; it is passed continuously from generation to generation. When you were born, nature did not assemble you from molecules: the information came from your parents' DNA, and theirs from their parents, and so on (\vlink{734}{12:14}). Following evolution back, researchers are trying to find out how the first self-copying ``protocell'' formed in nature (\vlink{753}{12:33}).
+
+Building a living cell in the lab is not the goal of abiogenesis research (\vlink{776}{12:56}). Even the simplest living cells today are extremely complex because they carry billions of years of evolution; they did not suddenly form in nature. Expecting scientists to bypass the whole process and make them directly in the lab is foolish (\vlink{793}{13:13}). Those who say an intelligent creator is necessary should note that such a creator does not seem to bypass the process either: if it did, we would expect to see complex cells forming spontaneously in nature, which has never been observed (\vlink{811}{13:31}).
+
+\section{``No Progress Since Miller--Urey''}
+Some, like Tour, claim science may never solve the origin of life, that we are still where we started, and that there has been no real progress since the Miller--Urey experiment (\vlink{830}{13:50}). That is wrong (\vlink{848}{14:08}). The Miller--Urey experiment was done in 1952: chemicals thought to have existed on the early Earth were exposed to early-Earth conditions in a closed flask, yielding building blocks such as amino acids (\vlink{848}{14:08}). Critics often quote it and claim it does not prove abiogenesis. That is partly right: it yielded only building blocks, and not in homochiral form (\vlink{867}{14:27}). But anyone who judges abiogenesis by this experiment alone, or says there has been no progress since, has no idea of the field (\vlink{885}{14:45}).
+
+\section{What Has Been Found}
+In later research, scientists have found many ways in which molecules needed for life could have formed under early-Earth conditions (\vlink{904}{15:04}). Besides amino acids, there are lipid membranes and information-carrying molecules such as RNA. They have found how RNA can catalyse the formation of complex molecules, how RNA can copy itself, and how RNA can improve itself through evolution (\vlink{921}{15:21}). Hundreds of studies exist in the field, and new research appears every day; those who say nothing new is happening have mistaken expectations (\vlink{940}{15:40}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm]
+\draw[BFgray,line width=1.4pt,-{Stealth}] (0,0) -- (13.2,0);
+\fill[BFblue] (0.5,0) circle (3pt); \node[font=\sffamily\scriptsize,text=BFblue,anchor=south,align=center] at (0.5,0.2) {\textbf{1952}\\Miller--Urey:\\amino acids};
+\fill[BFteal] (2.7,0) circle (3pt); \node[font=\sffamily\scriptsize,text=BFteal,anchor=north,align=center] at (2.7,-0.2) {\textbf{1960}\\Oró: adenine\\from cyanide};
+\fill[BFnavy] (4.9,0) circle (3pt); \node[font=\sffamily\scriptsize,text=BFnavy,anchor=south,align=center] at (4.9,0.2) {\textbf{1980s}\\ribozymes: RNA\\can be a catalyst};
+\fill[BFamber] (7.1,0) circle (3pt); \node[font=\sffamily\scriptsize,text=BFamber!80!black,anchor=north,align=center] at (7.1,-0.2) {\textbf{2009}\\RNA nucleotides made\\in plausible steps};
+\fill[BFgreen] (9.3,0) circle (3pt); \node[font=\sffamily\scriptsize,text=BFgreen,anchor=south,align=center] at (9.3,0.2) {\textbf{2014}\\cross-chiral\\ribozyme};
+\fill[BFred] (11.5,0) circle (3pt); \node[font=\sffamily\scriptsize,text=BFred,anchor=north,align=center] at (11.5,-0.2) {\textbf{2015}\\precursors of RNA, proteins\\and lipids from one chemistry};
+\end{tikzpicture}
+\caption[Some steps since Miller--Urey]{\textbf{Some steps since Miller--Urey} (from the scientific literature, not the video): Oró (1960), Cech and Altman (ribozymes, 1980s), Powner, Gerland and Sutherland (2009), Sczepanski and Joyce (2014), Patel et al.\ (2015). Chapter~\ref{ch:5} gives more detail.}\label{fig:12-progress}
+\end{figure}
+
+\section{What Abiogenesis Is Trying to Do}
+Critics think abiogenesis means making life from non-living matter in the lab, and that only when scientists build a living cell will the theory be proven (\vlink{957}{15:57}). Perhaps scientists will do that one day, but it is not the goal of the research. Even if it happened, the question would remain: how did it happen under early-Earth conditions? How nature produced what we call life is what abiogenesis research aims to discover (\vlink{976}{16:16}).
+
+\begin{keyidea}{Two different questions}
+``Can chemists make a living cell?'' is an engineering question. ``How did the first life arise on the early Earth?'' is a historical question, investigated by finding plausible natural pathways for each step and testing them. Answering the first would not answer the second, and the second can make progress without the first.
+\end{keyidea}
+
+\section*{Questions and Answers}
+\begin{qabox}{Is a working protein too improbable to form by chance?}
+The usual calculation assumes a long, modern protein and one exact sequence. Early proteins could have been short, many sequences can do the same job, and selection refines whatever works.
+\end{qabox}
+\begin{qabox}{Why does life use only left-handed amino acids?}
+That is still being researched. Proposed explanations include mineral surfaces, small excesses from space, and chemistry that amplifies a slight imbalance; a 2014 ribozyme showed RNA copying can work even in a mixed solution.
+\end{qabox}
+\begin{qabox}{Does life break the second law of thermodynamics?}
+No. The law applies to closed systems. Living things take in energy and give off heat, so total entropy still increases.
+\end{qabox}
+
+\begin{summarybox}
+\begin{itemize}[leftmargin=1.2em,itemsep=2pt]
+\item How life began is not fully solved, and it is a common place to invoke a creator.
+\item Protein-probability arguments assume long, specific modern sequences; short and varied sequences can work, and selection refines them.
+\item Chirality is a real puzzle, but mineral catalysis, meteorite excesses and a cross-chiral ribozyme (2014) suggest ways forward.
+\item Life does not violate the second law, because living things are open systems.
+\item Nature never assembles cells from parts, so ``build a cell in the lab'' is not the test of abiogenesis.
+\item Expertise in one field does not transfer automatically; research since 1952 has made substantial progress.
+\end{itemize}
+\end{summarybox}
+
+\section*{Exercises}
+\begin{enumerate}[leftmargin=1.6em]
+\item Calculate the probability of one specific sequence of 10 amino acids chosen from 20. Why is the probability of getting \emph{some} useful sequence much higher?
+\item Explain why a refrigerator, which makes its inside colder and more ordered, does not violate the second law. Relate this to living cells.
+\item Explain the difference between the engineering question and the historical question about the origin of life.
+\end{enumerate}
+\textbf{Short answers.} (1) $(1/20)^{10} \approx 10^{-13}$; many different sequences can perform the same function, so the chance of hitting at least one is far larger. (2) It is plugged in: it uses electrical energy and releases more heat at the back than it removes inside, so total entropy rises; cells similarly use food or sunlight and release heat. (3) Building a cell in a lab shows what is possible with guidance; the historical question asks which steps could happen unguided on the early Earth.

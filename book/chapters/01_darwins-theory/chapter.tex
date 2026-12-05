@@ -1,0 +1,290 @@
+\renewcommand{\BFvid}{hrwg-Azh4po}
+\chapter{How Evolution Works: Darwin's Theory Explained}\label{ch:1}
+
+\begin{BFoverview}
+Where did we come from, and how did the enormous variety of life around us come to be? For most of history the only answers were religious or philosophical. The theory of evolution by natural selection was the first explanation built on evidence, and it is now supported by genetics, palaeontology and geology. This chapter sets out Darwin's three-point argument and explains where the variation it relies on comes from. It then looks at artificial selection in dogs, cattle and crops as a small-scale demonstration, shows how populations split into separate species, and ends with the tree of life that connects every organism on Earth.
+\end{BFoverview}
+
+\begin{objectivesbox}
+\begin{itemize}[leftmargin=1.2em,itemsep=1pt]
+\item State the three points of Darwin's theory of natural selection and explain why variation is essential to it.
+\item Name four sources of genetic variation: DNA differences, sexual reproduction, horizontal gene transfer and mutation.
+\item Use artificial selection (dog breeds, dairy cattle, cabbage, strawberries) to explain how selection reshapes a species.
+\item Explain reproductive isolation using the horse, the donkey and the sterile mule.
+\item Distinguish geographic (allopatric) from behavioural (sympatric) speciation, with the Galápagos tortoises and the apple maggot fly as examples.
+\item Read a tree of life and explain what ``closest living relative'' means for humans and chimpanzees.
+\end{itemize}
+\end{objectivesbox}
+
+\begin{videobox}{How does the theory of evolution work? --- Darwin's Theory of evolution explained}
+Source lecture: \href{https://youtu.be/hrwg-Azh4po}{\texttt{youtu.be/hrwg-Azh4po}} (20:09). Each time opens the lecture where the section's material begins.\par\smallskip
+\begin{tabularx}{\linewidth}{@{}p{1.5cm}L@{}}
+\href{https://youtu.be/hrwg-Azh4po?t=0}{\texttt{0:00}} & 1.\ Why the Theory Matters\\
+\href{https://youtu.be/hrwg-Azh4po?t=79}{\texttt{1:19}} & 2.\ Darwin's Three Points\\
+\href{https://youtu.be/hrwg-Azh4po?t=135}{\texttt{2:15}} & 3.\ Variation: The Raw Material\\
+\href{https://youtu.be/hrwg-Azh4po?t=189}{\texttt{3:09}} & 4.\ Where Variation Comes From\\
+\href{https://youtu.be/hrwg-Azh4po?t=340}{\texttt{5:40}} & 5.\ Natural Selection at Work\\
+\href{https://youtu.be/hrwg-Azh4po?t=396}{\texttt{6:36}} & 6.\ Artificial Selection: Dogs, Cattle and Crops\\
+\href{https://youtu.be/hrwg-Azh4po?t=586}{\texttt{9:46}} & 7.\ From Breeds to Species: Reproductive Isolation\\
+\href{https://youtu.be/hrwg-Azh4po?t=733}{\texttt{12:13}} & 8.\ Geographic and Behavioural Speciation\\
+\href{https://youtu.be/hrwg-Azh4po?t=1032}{\texttt{17:12}} & 9.\ The Tree of Life and Common Ancestry\\
+\end{tabularx}
+\end{videobox}
+
+\section{Why the Theory Matters}
+The video opens by placing the theory of evolution among the most famous and widely accepted theories ever proposed in science. It is not a lone idea. It is supported by evidence from several independent fields, including \textbf{genetics}, \textbf{palaeontology} (the study of fossils) and \textbf{geology}. It also answers some of our oldest questions. Where did we come from? How did the many forms of life we see around us arise?
+
+For centuries those questions had no evidence-based answer, only religious and philosophical accounts whose accuracy nobody could test. Evolution changed that in two ways. First, it gave us a method for tracing our own origins. Second, it showed that \emph{all} the biodiversity on Earth, from a tiny bacterium to an elephant to a human being, is related, and that all of it arose through a natural process (\vlink{36}{0:36}).
+
+\begin{keyidea}{Two claims, not one}
+Darwin's theory makes two connected claims. The first is a \emph{mechanism}: natural selection acting on variation changes species over time and eventually produces new ones. The second is a \emph{history}: all living things descend from common ancestors and form a single branching tree. The chapter covers the mechanism first and the tree last.
+\end{keyidea}
+
+\section{Darwin's Three Points}
+Charles Darwin presented the theory in his book \emph{On the Origin of Species}, published in \textbf{1859}. In it, natural selection is the driving force that changes organisms and, over long periods, produces new species. The video reduces the argument to three points (\vlink{79}{1:19}).
+
+\begin{enumerate}[leftmargin=1.6em]
+\item \textbf{Variation.} Members of a species living in the same environment differ slightly from one another, in physical features and also in traits and behaviour.
+\item \textbf{Selection.} Individuals whose features give them an edge in competition with other members of their own species in that environment are more likely to survive and pass on their lineage. This is what \textbf{natural selection} means.
+\item \textbf{Accumulation.} Generation after generation, selection keeps favouring certain features. Over a long time this produces a new species that differs from its ancestors in many ways.
+\end{enumerate}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=0.55cm and 0.5cm]
+\node[BFcard,draw=BFteal,fill=BFteal!8,text width=2.3cm] (v) {\textbf{1. Variation}\\[2pt]\scriptsize individuals differ in body, traits, behaviour};
+\node[BFcard,draw=BFblue,fill=BFblue!8,text width=2.3cm,right=of v] (s) {\textbf{2. Selection}\\[2pt]\scriptsize helpful variants survive and reproduce more};
+\node[BFcard,draw=BFamber,fill=BFamber!10,text width=2.3cm,right=of s] (a) {\textbf{3. Accumulation}\\[2pt]\scriptsize favoured traits build up over generations};
+\node[BFcard,draw=BFnavy,fill=BFnavy!8,text width=7.9cm,below=0.9cm of s] (n) {\textbf{New species}: after many generations, a population that differs from its ancestors in appearance, shape and behaviour};
+\draw[BFarrow] (v) -- (s); \draw[BFarrow] (s) -- (a);
+\draw[BFarrow] (a.south) |- ([yshift=0.3cm]n.north east) -- ++(0,-0.3) ;
+\draw[BFarrow,dashed,BFgray!70] (a.north) -- ++(0,0.45) -| node[pos=0.25,BFedge,above]{repeat every generation} (v.north);
+\end{tikzpicture}
+\caption[Darwin's three-point argument]{\textbf{Darwin's three-point argument.} Variation supplies the options, selection keeps the ones that work in a given environment, and repetition over many generations accumulates the change into a new species.}\label{fig:1-three}
+\end{figure}
+
+\section{Variation: The Raw Material}
+The first point is about \textbf{variation}, and variation exists even inside a single species. All humans belong to one species, yet no two humans are the same. Even children of the same parents differ, with the single exception of identical twins (\vlink{135}{2:15}).
+
+Variation is not just helpful to natural selection; it is required. The video makes the point with an everyday comparison. Suppose a shop has only T-shirts of the same colour and size. Choosing between them means nothing, because whichever one you pick, you get the same shirt. In the same way, if every member of a species were identical, there would be nothing for nature to select (\vlink{171}{2:51}).
+
+\begin{notebox}{Why ``selection'' needs choices}
+Selection, natural or artificial, can only \emph{sort} what already exists. It does not design new features on demand. That is why the next question, where variation comes from, sits at the centre of the theory.
+\end{notebox}
+
+\section{Where Variation Comes From}
+When Darwin proposed his theory, nobody knew about genes or DNA, so he could not explain what caused variation. Today we know the cause lies in each organism's \textbf{DNA} (\vlink{189}{3:09}).
+
+\subsection{DNA, the instruction set}
+DNA is a long molecule shaped like a twisted ladder. Its information is written in a sequence of four chemical ``letters'', the bases A, C, G and T. That information shapes how an organism's organs develop, what structure they have and how they work. It helps determine facial features, eye colour, skin and hair colour, and even behaviour. Different organisms carry different DNA, which is why they look and act differently.
+
+\begin{clarifybox}{Four bases, not four atoms}
+The English audio track describes DNA as a chain of ``four different types of atoms''. The four building blocks are actually \emph{nucleotides}, each carrying one of four bases: adenine (A), cytosine (C), guanine (G) or thymine (T). Each base is a small molecule made of many atoms.
+\end{clarifybox}
+
+DNA differs \emph{between} species and also \emph{within} a species. That is why your siblings share some of your features but are not ``Xerox copies'' of you (\vlink{247}{4:07}). The video names three processes that generate this variation.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\node[BFcard,draw=BFnavy,fill=BFnavy!8,minimum width=2.8cm] (c) at (0,0) {\textbf{Genetic}\\\textbf{variation}};
+\node[BFcard,draw=BFteal,fill=BFteal!8,text width=3.0cm] (sx) at (-3.6,1.7) {\textbf{Sexual reproduction}\\\scriptsize random shuffling of genes from two parents};
+\node[BFcard,draw=BFblue,fill=BFblue!8,text width=3.0cm] (hg) at (3.6,1.7) {\textbf{Horizontal gene transfer}\\\scriptsize bacteria pass genetic material to each other};
+\node[BFcard,draw=BFamber,fill=BFamber!10,text width=3.0cm] (mu) at (0,-2.2) {\textbf{Mutation}\\\scriptsize copying errors that escape DNA repair};
+\draw[BFarrow] (sx) -- (c); \draw[BFarrow] (hg) -- (c); \draw[BFarrow] (mu) -- (c);
+\node[font=\sffamily\scriptsize,text=BFgray,text width=3.4cm,align=center] at (-3.6,-1.4) {most animals and plants};
+\node[font=\sffamily\scriptsize,text=BFgray,text width=3.4cm,align=center] at (3.6,-1.4) {all living things};
+\end{tikzpicture}
+\caption[Three sources of genetic variation]{\textbf{Three sources of genetic variation} named in the video. Sexual reproduction reshuffles existing variants, horizontal gene transfer moves them between bacteria, and mutation creates new ones.}\label{fig:1-sources}
+\end{figure}
+
+\subsection{Sexual reproduction}
+In sexual reproduction, genes from two parents are combined at random. As a result, children of the same parents are never exactly alike, again except for identical twins (\vlink{265}{4:25}).
+
+\subsection{Horizontal gene transfer}
+Bacteria reproduce without sex, but they have another route to variation, \textbf{horizontal gene transfer}. Here one bacterium passes some of its genetic material directly to another (\vlink{284}{4:44}). This is one reason antibiotic resistance can spread so fast among bacteria.
+
+\subsection{Mutation}
+A \textbf{mutation} is a random change in DNA. Every time a cell divides, it copies its DNA. The copying is highly accurate, but errors still slip in. In most cases the cell's repair machinery fixes them; the errors that escape repair become a permanent part of the DNA, and those are mutations (\vlink{301}{5:01}).
+
+\begin{definitionbox}{Mutation}
+A heritable change in the DNA sequence. Mutations arise from copying errors during cell division, among other causes. Most are neutral or harmful, and a few are beneficial in a particular environment. Chapter~\ref{ch:9} looks at documented beneficial mutations.
+\end{definitionbox}
+
+\section{Natural Selection at Work}
+Some of these variations give an organism an edge over others in its environment. The organism is more likely to survive and reproduce, so the helpful trait is passed on and becomes more common. Variations that make an organism worse at competing tend not to reach future generations (\vlink{340}{5:40}).
+
+Nature, in other words, keeps preserving some variations and rejecting others. That continuous sorting is natural selection. Generation by generation it reshapes organisms. Given enough time, it produces a species quite different from its ancestors in appearance, shape and behaviour. The video calls this the ``invisible hand of nature'' that has shaped Earth's biodiversity over immense spans of time.
+
+\begin{warningbox}{Selection is not a goal}
+``Invisible hand'' is a metaphor. Natural selection has no plan or target. It is simply the fact that, in a given environment, some heritable variants leave more offspring than others. If the environment changes, the ``best'' variant can change too.
+\end{warningbox}
+
+\section{Artificial Selection: Dogs, Cattle and Crops}
+The best everyday demonstration of selection is our most trusted friend, the dog (\vlink{396}{6:36}). Dog breeds around the world look and behave completely differently, yet all descend from a single ancestral population. According to the video, dogs arose about \textbf{50,000 years ago} from a species of wolf that is now extinct.
+
+\begin{clarifybox}{When dogs were domesticated}
+The original Hindi audio says about 50,000 years; the English dub track mishears this as ``500 years''. The 50,000-year figure sits at the high end of current estimates. Genetic and archaeological studies usually place dog domestication roughly 15,000 to 40,000 years ago, from a wolf population that has since died out. The broader point, that every breed shares one wild ancestor, is well supported.
+\end{clarifybox}
+
+Because they were useful for hunting, dogs gradually spread to every human group on Earth. Different environments and \textbf{selective breeding} by humans gave them their many colours, shapes and sizes. Many modern breeds were created in only the last \textbf{200 years} (\vlink{452}{7:32}). If artificial selection can make such dramatic changes so quickly, natural selection working over far longer periods can shape organisms too.
+
+\begin{casestudy}{What human selection has already done}
+\begin{itemize}[leftmargin=1.2em,itemsep=1pt]
+\item \textbf{Dairy cattle.} To maximise milk, people bred the highest-yielding cows for generations. Today's cattle produce far more milk than a calf needs and keep producing it after the calf no longer depends on it (\vlink{490}{8:10}).
+\item \textbf{Crops.} Soon after agriculture began, farmers learned that seeds from better plants give better harvests. Wild cabbage was once a tall, leafy plant; selection turned it into the compact globe we buy today (\vlink{547}{9:07}).
+\item \textbf{Strawberries and mangoes.} Cultivated strawberries are larger and sweeter than wild ones, and selective breeding has given us many mango varieties.
+\end{itemize}
+\end{casestudy}
+
+The video then asks: if human selection can create hundreds of varieties in such a short time, how much biodiversity could selection by nature create over \emph{billions} of years (\vlink{586}{9:46})?
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.92\linewidth,height=4.6cm,xbar,bar width=9pt,xmin=0,xmax=105,
+  symbolic y coords={Teacup Poodle,Tibetan Mastiff},ytick=data,
+  xlabel={\sffamily\small typical adult weight (kg), as stated in the video},
+  nodes near coords,nodes near coords style={font=\sffamily\scriptsize},
+  y tick label style={font=\sffamily\small},x tick label style={font=\sffamily\scriptsize},
+  enlarge y limits=0.6,axis lines*=left]
+\addplot[fill=BFteal!70,draw=BFteal] coordinates {(0.5,Teacup Poodle) (90,Tibetan Mastiff)};
+\end{axis}
+\end{tikzpicture}
+\caption[Same species, 180 times the weight]{\textbf{Same species, 180 times the weight.} The video's figures for the smallest and one of the largest dogs (\vlink{604}{10:04}). Despite the difference, both are one species with very similar DNA.}\label{fig:1-dogs}
+\end{figure}
+
+\section{From Breeds to Species: Reproductive Isolation}
+Breeds are not species. The world's smallest dog, the Teacup Poodle, weighs about half a kilogram, while the Tibetan Mastiff weighs nearly 90 kilograms (\vlink{604}{10:04}). Size and behaviour may make natural mating between them impossible, yet with artificial insemination the female can give birth to perfectly healthy puppies. Their DNA is still similar enough to combine.
+
+When two lineages of one ancestral species evolve separately for long enough, their DNA eventually becomes so different that they can no longer produce healthy offspring. The video's example is the \textbf{mule} (\vlink{658}{10:58}).
+
+\begin{casestudy}{Horse + donkey = mule}
+A mule is not a species of its own. It is the offspring of a horse and a donkey. Mules are sterile and cannot produce offspring of their own. Horses and donkeys are two branches of the same ancient ancestor that have diverged far enough that their DNA can no longer combine to make a fertile individual. Push the divergence further and fertilisation fails completely: lions and domestic cats share a common ancestor, but even artificial insemination cannot make them conceive.
+\end{casestudy}
+
+\begin{definitionbox}{Species (biological species concept)}
+A group of populations whose members can interbreed and produce fertile offspring, and which are reproductively isolated from other such groups. The mule shows a late stage of isolation: offspring are possible, but they are sterile.
+\end{definitionbox}
+
+\section{Geographic and Behavioural Speciation}
+Why do descendants of one ancestor go separate ways and become different species? The video's answer is a \textbf{barrier}, physical or not, that stops two groups of the same species from interbreeding. It names two kinds (\vlink{733}{12:13}).
+
+\subsection{Geographic barriers}
+In geographic (\textbf{allopatric}) speciation, a physical barrier splits a species into two groups that can no longer meet. Each group evolves separately. After a long time their DNA differs so much that, even if the barrier disappears, they no longer mate, or cannot produce offspring when they do. Moving tectonic plates create and split continents, volcanoes raise new islands from the sea, mountains rise, rivers cut land apart, and sometimes a group simply migrates far away. Distance itself then acts as the barrier (\vlink{771}{12:51}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[pop/.style={circle,draw=#1,fill=#1!25,minimum size=0.42cm,inner sep=0pt},x=1cm,y=1cm]
+% allopatric
+\node[font=\sffamily\bfseries\small,text=BFnavy] at (2.7,3.0) {Geographic (allopatric)};
+\foreach \x/\y in {0.5/2.1,1.0/1.6,1.5/2.2,2.0/1.7,3.4/2.0,3.9/1.5,4.4/2.1,4.9/1.6} \node[pop=BFteal] at (\x,\y) {};
+\fill[BFblue!30] (2.6,1.1) rectangle (2.9,2.6); \node[font=\sffamily\scriptsize,text=BFblue,rotate=90] at (2.75,1.85) {river};
+\draw[BFarrow] (2.7,0.95) -- (2.7,0.45);
+\foreach \x/\y in {0.5/0.0,1.0/-0.4,1.5/0.1,2.0/-0.3} \node[pop=BFteal] at (\x,\y) {};
+\foreach \x/\y in {3.4/0.0,3.9/-0.4,4.4/0.1,4.9/-0.3} \node[pop=BFamber,regular polygon,regular polygon sides=4] at (\x,\y) {};
+\fill[BFblue!30] (2.6,-0.6) rectangle (2.9,0.3);
+\node[font=\sffamily\scriptsize,text=BFgray,text width=5cm,align=center] at (2.7,-1.0) {a barrier splits one population;\\each half evolves separately};
+% sympatric
+\begin{scope}[xshift=6.3cm]
+\node[font=\sffamily\bfseries\small,text=BFnavy] at (2.4,3.0) {Behavioural (sympatric)};
+\node[draw=BFgreen,fill=BFgreen!10,rounded corners,font=\sffamily\scriptsize,minimum width=1.4cm] at (1.0,2.5) {hawthorn};
+\node[draw=BFred,fill=BFred!10,rounded corners,font=\sffamily\scriptsize,minimum width=1.4cm] at (3.8,2.5) {apple};
+\foreach \x/\y in {0.6/1.8,1.1/1.5,1.6/1.9,2.4/1.6,3.0/1.9} \node[pop=BFteal] at (\x,\y) {};
+\draw[BFarrow] (2.4,1.2) -- (2.4,0.55);
+\foreach \x/\y in {0.6/0.0,1.1/-0.3,1.6/0.1} \node[pop=BFteal] at (\x,\y) {};
+\foreach \x/\y in {3.2/0.0,3.7/-0.3,4.2/0.1} \node[pop=BFred,regular polygon,regular polygon sides=4] at (\x,\y) {};
+\draw[densely dotted,BFgray] (2.4,-0.6) -- (2.4,0.4);
+\node[font=\sffamily\scriptsize,text=BFgray,text width=5cm,align=center] at (2.4,-1.0) {same place, no barrier;\\a new host splits the population};
+\end{scope}
+\end{tikzpicture}
+\caption[Two routes to a new species]{\textbf{Two routes to a new species.} Left: a physical barrier such as a river divides a population. Right: part of a population adopts a new host or behaviour, here the apple maggot fly switching from hawthorn to apple, and stops interbreeding with the rest.}\label{fig:1-speciation}
+\end{figure}
+
+The organisms that first gave Darwin the idea of evolution are a case of geographic speciation. On the \textbf{Galápagos Islands}, a group of small islands near South America, Darwin found that each island's tortoises and birds looked slightly different. Local people could tell which island a tortoise or bird came from just by looking at it. Darwin later found a direct link between the food available on each island and the physical features of its tortoise and bird species (\vlink{848}{14:08}).
+
+\begin{correctionbox}{Pacific, not Atlantic}
+The video places the Galápagos ``in the Atlantic Ocean near South America''. The islands are in the \textbf{Pacific Ocean}, about 1,000\,km west of Ecuador, the country they belong to.
+\end{correctionbox}
+
+On fertile islands, tortoises fed on low vegetation and had \textbf{dome-shaped} shells. On dry, rocky islands, the main food grew high up, and a tortoise had to stretch its neck upward to reach it. There the conditions favoured tortoises that could raise their necks higher, and over generations \textbf{saddle-shaped} shells, which leave room to lift the neck, evolved (\vlink{868}{14:28}). Darwin's explanation was speculation in his day. Genetic studies have since confirmed that the different Galápagos tortoise species descend from a common ancestor.
+
+\subsection{Behavioural barriers}
+Speciation can also happen without any physical barrier. A group adopts a new behaviour, for example a new food source, and its descendants adapt to it. They then keep to their own group even though nothing stops them from mixing. Scientists debated whether this really happens, but many examples have been found in recent years (\vlink{942}{15:42}).
+
+\begin{casestudy}{The apple maggot fly}
+In North America a fruit fly lays its eggs in apples. Apples are not native there; they were brought in from outside. Research showed that the apple-laying fly descends from a local fly that lays its eggs in \textbf{hawthorn} fruit. Each fly's life cycle is tied to one kind of tree, so the flies that switched to apples, and their offspring, came to depend on apples. They are now on the way to becoming a new species (\vlink{995}{16:35}).
+\end{casestudy}
+
+\begin{clarifybox}{Dates in the apple fly story}
+The video says apples were planted in North America in the 19th century. European settlers actually brought apples there in the 1600s. The fly's shift from hawthorn to apple was first recorded in the mid-1800s. The fly is \emph{Rhagoletis pomonella}, and biologists usually describe the apple and hawthorn groups as host races in the process of splitting rather than fully separate species.
+\end{clarifybox}
+
+\section{The Tree of Life and Common Ancestry}
+Once we know how natural selection produces new species, a bigger question follows. Could every life form on Earth be related? This is the second part of Darwin's theory, and research has confirmed it many times: all biodiversity on Earth evolved from a single ancient organism (\vlink{1032}{17:12}).
+
+If we classify all of Earth's biodiversity, we get a giant \textbf{tree of life} with many branches and sub-branches. Trace any two branches downward and you reach a point where they share a source. Every species shares a common ancestor with some other species. Your grandfather is the common ancestor of you, your siblings, your cousins, your father and your uncles. In the same way, any two life forms, however different they look, are distant relatives (\vlink{1067}{17:47}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm,y=1cm,lab/.style={font=\sffamily\small,anchor=west},tm/.style={font=\sffamily\scriptsize,text=BFgray}]
+\draw[BFline,BFnavy] (0,-1.43) -- (1,-1.43);
+\draw[BFline,BFnavy] (1,-0.66) -- (1,-2.2); \draw[BFline,BFnavy] (1,-2.2) -- (8,-2.2) node[lab] {Bacteria};
+\draw[BFline,BFnavy] (1,-0.66) -- (2.5,-0.66);
+\draw[BFline,BFnavy] (2.5,0.075) -- (2.5,-1.4); \draw[BFline,BFnavy] (2.5,-1.4) -- (8,-1.4) node[lab] {Plants};
+\draw[BFline,BFnavy] (2.5,0.075) -- (4,0.075);
+\draw[BFline,BFnavy] (4,0.75) -- (4,-0.6); \draw[BFline,BFnavy] (4,-0.6) -- (8,-0.6) node[lab] {Fish};
+\draw[BFline,BFnavy] (4,0.75) -- (5.5,0.75);
+\draw[BFline,BFnavy] (5.5,1.3) -- (5.5,0.2); \draw[BFline,BFnavy] (5.5,0.2) -- (8,0.2) node[lab] {Dogs};
+\draw[BFline,BFnavy] (5.5,1.3) -- (7,1.3);
+\draw[BFline,BFteal,line width=1.6pt] (7,1.6) -- (7,1.0);
+\draw[BFline,BFteal,line width=1.6pt] (7,1.6) -- (8,1.6) node[lab,text=BFteal] {\textbf{Humans}};
+\draw[BFline,BFteal,line width=1.6pt] (7,1.0) -- (8,1.0) node[lab,text=BFteal] {\textbf{Chimpanzees}};
+\fill[BFamber] (7,1.3) circle (2.5pt);
+\draw[BFgray,thin] (7,1.3) -- (6.4,2.0) node[tm,anchor=south,align=center] {common ancestor, $\sim$6 million years ago};
+\fill[BFred] (1,-1.43) circle (3pt); \node[tm,anchor=east,align=right] at (0.0,-1.43) {single ancient\\ancestor};
+\draw[BFarrow] (0.2,-2.8) -- node[below,tm] {time (past $\rightarrow$ present)} (8,-2.8);
+\end{tikzpicture}
+\caption[A simplified tree of life]{\textbf{A simplified tree of life} (not to scale). Every branch point is a common ancestor. Humans and chimpanzees share the most recent one among living species, about 6 million years ago according to the video (\vlink{1119}{18:39}).}\label{fig:1-tree}
+\end{figure}
+
+On this tree, the \textbf{chimpanzee is our closest living relative} (\vlink{1101}{18:21}). That means that among species alive today, chimps are the ones with which humans share the most recent common ancestor. ``Closest'' on the tree of life can still mean hundreds of thousands or millions of years. The human lineage branched off from the other apes about \textbf{6 million years ago} and passed through several human species on the way to modern humans. At one time different human species lived in different parts of the world. All of them went extinct for various reasons except one, \emph{Homo sapiens}: us (\vlink{1137}{18:57}).
+
+\begin{warningbox}{Humans did not evolve from chimpanzees}
+A closest living relative is a cousin, not an ancestor. Humans and chimpanzees both descend from an ape population that lived about 6 million years ago and that was neither a human nor a modern chimp. Chapter~\ref{ch:2} returns to this point to answer ``why are there still monkeys?''
+\end{warningbox}
+
+The video ends by noting that evolution offers a logical, evidence-based way to explore the history of every form of life without any divine intervention. It adds that this is exactly why some people find the theory hard to accept: if life is a natural process, it seems to them to leave no role for a creator and his messages (\vlink{1158}{19:18}). Later chapters (\ref{ch:6}, \ref{ch:7} and \ref{ch:11}) examine those objections in detail.
+
+\begin{notebox}{Science and belief}
+Evolution is a scientific explanation of how living things change and diversify, and it is tested against evidence. Whether it conflicts with a given faith depends on that faith's claims; many religious people and institutions accept evolution. This book reports the speaker's framing and keeps the scientific claims separate.
+\end{notebox}
+
+\section*{Questions and Answers}
+\begin{qabox}{Why can't natural selection work without variation?}
+Selection only sorts existing differences. If every individual were identical, no variant could out-survive or out-reproduce another, just as choosing among identical T-shirts is meaningless.
+\end{qabox}
+\begin{qabox}{If a Teacup Poodle and a Tibetan Mastiff cannot mate naturally, why are they the same species?}
+Their DNA is still compatible. With artificial insemination they produce healthy, fertile puppies. The barrier is size and behaviour, not genetic incompatibility.
+\end{qabox}
+\begin{qabox}{What does a sterile mule tell us about evolution?}
+Horses and donkeys share an ancestor but have diverged so far that their offspring cannot reproduce. That is reproductive isolation at work, the point where two lineages have become separate species.
+\end{qabox}
+\begin{qabox}{How can a new species form without a physical barrier?}
+Through a behavioural shift. The apple maggot fly switched from hawthorn to apple; because each fly's life cycle is tied to its host fruit, the two groups stopped interbreeding even though they live in the same area.
+\end{qabox}
+
+\begin{summarybox}
+\begin{itemize}[leftmargin=1.2em,itemsep=2pt]
+\item Darwin's \emph{On the Origin of Species} (1859) argues that variation, selection and accumulation over generations produce new species.
+\item Variation comes from DNA differences, created by sexual reproduction, horizontal gene transfer in bacteria, and mutations that escape repair.
+\item Artificial selection in dogs, cattle, cabbage and strawberries shows how much selection can change a species in a short time.
+\item Lineages become separate species when they can no longer produce fertile offspring (horse + donkey = sterile mule).
+\item Barriers can be geographic (the Galápagos tortoises) or behavioural (the apple maggot fly).
+\item All life forms one tree. Chimpanzees are our closest living relatives, sharing an ancestor with us about 6 million years ago.
+\end{itemize}
+\end{summarybox}
+
+\section*{Exercises}
+\begin{enumerate}[leftmargin=1.6em]
+\item Explain, in your own words, why identical twins are an exception to the rule that siblings differ genetically.
+\item Classify each as artificial or natural selection: (a) dairy cattle bred for milk; (b) saddle-backed tortoises on dry islands; (c) the apple maggot fly's host shift.
+\item A river splits a population of beetles. List three things that must happen before the two halves count as separate species.
+\item Why is ``humans evolved from chimpanzees'' wrong? Rewrite it as a correct sentence.
+\end{enumerate}
+\textbf{Short answers.} (1) Identical twins come from one fertilised egg that split, so they start with the same DNA. (2) (a) artificial; (b) natural; (c) natural (behavioural speciation). (3) Separate evolution over many generations; build-up of genetic differences; loss of the ability to produce fertile offspring together. (4) ``Humans and chimpanzees share a common ancestor that lived about 6 million years ago.''

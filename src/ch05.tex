@@ -1,0 +1,301 @@
+\chapter{How Did Life Begin on Earth?}\label{ch:5}
+
+\begin{BFoverview}
+What is life, and how did it begin? Is it part of the natural order, or does it need a divine power? This is one of humanity's oldest questions, and for most of history every answer ended in the supernatural. The video argues that such answers are less explanations than ways of avoiding one, and that only in the last century has science been able to attack the question seriously. This chapter separates evolution (how life diversified) from \emph{abiogenesis} (how life arose from non-life), asks why life is hard to define, and follows the scientific trail: the end of ``vital force'', the Miller--Urey experiment, the protein-probability objection, the RNA world, membranes, energy at hydrothermal vents, and a scenario that pulls them together.
+\end{BFoverview}
+
+\begin{objectivesbox}
+\begin{itemize}[leftmargin=1.2em,itemsep=1pt]
+\item Distinguish evolution, which explains how life diversified, from abiogenesis, which asks how life arose from non-living matter.
+\item Explain why there is no clear-cut scientific definition of life, using viruses as the example.
+\item Describe life as a system that maintains order against entropy, and name its three key components: DNA (or RNA), proteins and a lipid membrane.
+\item Explain how Wöhler's urea synthesis and the Miller--Urey experiment ended the idea of a ``vital force''.
+\item Evaluate the ``a protein is too improbable'' and ``watch in a bag'' arguments, and summarise the responses.
+\item Outline the RNA-world hypothesis and the evidence on RNA polymerisation, membrane formation and energy at hydrothermal vents.
+\end{itemize}
+\end{objectivesbox}
+
+%%VIDEOBOX%%
+
+\section{An Old Question}
+The video opens with a cluster of questions: what is life, how did it begin on Earth, is it part of the natural order or beyond it, and has science solved the puzzle (\vlink{0}{0:00})? How life began is among the oldest questions in human history. Many thinkers tried to answer it, but every answer eventually came to rest on something supernatural, known in everyday language as God (\vlink{39}{0:39}).
+
+The video's view is that such an answer is not really an answer but a way of avoiding one, because it can be fitted to anything we do not yet understand (\vlink{59}{0:59}). Lacking a satisfactory answer, humanity got by with the God hypothesis. Only in the past century or so has scientific progress made a serious investigation possible (\vlink{98}{1:38}).
+
+\begin{notebox}{The ``God of the gaps''}
+Philosophers call the pattern the video describes the \emph{God of the gaps}: invoking a supernatural cause for whatever science has not yet explained. Many religious thinkers also reject it, because the gaps tend to shrink as science advances. Whether God exists is not a question this chapter tries to settle; the chapter is about what science has learned.
+\end{notebox}
+
+\section{From Cells to Common Ancestry}
+In the 17th century an English scientist looked through a microscope and saw tiny living things invisible to the naked eye (\vlink{116}{1:56}). In the 19th century it became clear that every form of life, whether a human, a tree or an elephant, is built from small units called \textbf{cells} (\vlink{136}{2:16}). That offered a route to the question: if we understand how a living cell works, we may understand what life is, and perhaps how it came to exist (\vlink{153}{2:33}).
+
+\begin{correctionbox}{Who first saw bacteria}
+The captions name ``Robert Hooke''. Hooke did coin the word ``cell'' in 1665, after seeing the empty cell walls in cork. The first person to see bacteria was the Dutch microscopist Antonie van Leeuwenhoek, in the 1670s.
+\end{correctionbox}
+
+When we look at Earth's biodiversity, the question arises of what created life and shaped it into so many forms (\vlink{173}{2:53}). Thanks to Charles Darwin, we can answer the second half: natural selection shaped life's diversity, and science has abundant evidence that life on Earth is the result of a long evolutionary journey (\vlink{194}{3:14}). Life was not always as we see it today. For a long stretch of Earth's early history, the only living things were single-celled organisms such as bacteria. The plants, animals and insects around us are recent by comparison: complex multicellular life appeared only about \textbf{600 million years ago} (\vlink{232}{3:52}). All living species trace back to a simple single-celled ancestor that scientists call \textbf{LUCA}, the Last Universal Common Ancestor (\vlink{250}{4:10}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\shade[left color=BFred!50,right color=BFteal!40] (0,0) rectangle (12,0.35);
+\foreach \x/\l in {0/4.5,2.67/3.5,5.33/2.5,8/1.5,10.67/0.5,12/0} {\draw[BFgray] (\x,0) -- (\x,-0.12); \node[font=\sffamily\scriptsize,text=BFgray,below] at (\x,-0.12) {\l};}
+\node[font=\sffamily\scriptsize,text=BFgray] at (6,-0.75) {billion years ago};
+\foreach \x/\y/\t/\c in {0/1.3/Earth forms (4.54)/BFred,1.1/2.3/oldest signs of life ($\sim$3.7--3.5)/BFamber,2.4/1.3/LUCA (before 3.5)/BFviolet,6.9/2.3/eukaryotic cells ($\sim$2)/BFblue,10.4/1.3/multicellular animals ($\sim$0.6)/BFgreen,11.8/2.3/humans/BFnavy}
+ {\draw[\c,thick] (\x,0.35) -- (\x,\y-0.15); \fill[\c] (\x,0.35) circle (2pt); \node[font=\sffamily\scriptsize,text=\c,anchor=south,align=center] at (\x,\y-0.2) {\t};}
+\end{tikzpicture}
+\caption[A timeline of life on Earth]{\textbf{A timeline of life on Earth.} For most of its history Earth was inhabited only by single-celled life; multicellular animals arrived about 600 million years ago, as the video says. Other dates are standard estimates added for reference.}\label{fig:5-timeline}
+\end{figure}
+
+\section{Evolution Is Not Abiogenesis}
+People often ask what the very first living form was and how it arose. The key point, the video stresses, is that the theory of evolution tells us how life on Earth \emph{developed}; it does not tell us how life \emph{originated} (\vlink{270}{4:30}). In science, the origin of life is not a question for evolutionary theory but for \textbf{abiogenesis}: the origin of living things from non-living matter (\vlink{289}{4:49}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=0.5cm]
+\node[BFcard,draw=BFgray,fill=BFgray!8,text width=2.6cm] (chem) {\textbf{Non-living chemistry}\\\scriptsize gases, water, minerals};
+\node[BFcard,draw=BFamber,fill=BFamber!10,text width=2.6cm,right=1.3cm of chem] (luca) {\textbf{First self-copying cell}\\\scriptsize ancestor of LUCA};
+\node[BFcard,draw=BFteal,fill=BFteal!8,text width=2.6cm,right=1.3cm of luca] (bio) {\textbf{All biodiversity}\\\scriptsize bacteria to humans};
+\draw[BFarrow] (chem) -- (luca); \draw[BFarrow] (luca) -- (bio);
+\draw[decorate,decoration={brace,amplitude=6pt,mirror},BFamber] ([yshift=-0.2cm]chem.south west) -- ([yshift=-0.2cm]luca.south east) node[midway,below=8pt,font=\sffamily\small\bfseries,text=BFamber] {abiogenesis};
+\draw[decorate,decoration={brace,amplitude=6pt,mirror},BFteal] ([yshift=-0.2cm,xshift=0.1cm]luca.south west) -- ([yshift=-0.2cm]bio.south east) node[midway,below=24pt,font=\sffamily\small\bfseries,text=BFteal] {evolution};
+\end{tikzpicture}
+\caption[Two different questions]{\textbf{Two different questions.} Abiogenesis asks how the first self-reproducing life arose from chemistry; evolution explains how that life diversified afterwards. Evidence for evolution does not depend on how the origin question is answered.}\label{fig:5-scope}
+\end{figure}
+
+\section{What Counts as Alive?}
+That raises the question of what separates living from non-living. Many people find it silly: even a ten-year-old can tell the difference (\vlink{308}{5:08}). At the everyday level, yes. But at the depth science works at, there is real confusion. Science still has no clear-cut definition that captures every living thing; every definition meets counter-examples in nature (\vlink{325}{5:25}).
+
+School textbooks list the properties of living things: they grow, reproduce, respire and take in energy (\vlink{344}{5:44}). Try to apply that list across nature and many things fail one or more tests. \textbf{Viruses}, for example, show none of the characteristics of life unless they are inside a living cell (\vlink{362}{6:02}). The lesson for origins research: we must think beyond today's usual characteristics of life. Most life around us meets them, but near the origin of life we may find simpler forms that would not pass today's definition (\vlink{380}{6:20}).
+
+\begin{keyidea}{A blurry boundary is expected}
+If life arose gradually from chemistry, there should be no sharp line between ``non-living'' and ``living'' at the start, just as there is no sharp line between two species (Chapter~\ref{ch:3}). The difficulty of defining life is what a gradual origin predicts.
+\end{keyidea}
+
+\section{The Watch-in-a-Bag Objection}
+The idea of life arising from non-life hurt many people's faith and has faced strong opposition, from street-level preachers to university lecturers (\vlink{399}{6:39}). One common argument goes like this (\vlink{418}{6:58}):
+
+\begin{claimbox}{Even a bacterium is too complex for chance}
+Put the parts of a watch in a bag and shake it for millions of years; the watch will never assemble itself. Likewise, even the simplest bacterium is far too complex to have formed by unguided natural processes.
+\end{claimbox}
+\begin{responsebox}
+The argument has several flaws (\vlink{437}{7:17}). First, abiogenesis does not claim that a complex life form like a bacterium formed directly from random chemical reactions. It proposes a long sequence of simpler steps, called \textbf{chemical evolution}, in which the molecules needed for life formed gradually rather than all at once (\vlink{457}{7:37}). Second, the process is not unguided like parts rattling in a bag. It is guided by the laws of chemistry, which make some combinations far more likely than others.
+\end{responsebox}
+
+\section{Darwin's Warm Little Pond}
+The idea of life from non-life is old (\vlink{475}{7:55}). Darwin himself suggested that life might have begun in a warm pond full of organic matter on the early Earth. In this \textbf{prebiotic soup}, many organic compounds react, forming more complex molecules; these react again, and some of the products can perform specific jobs. This is chemical evolution (\vlink{495}{8:15}). Later, several molecules combine into a system that uses the organic compounds in the soup to make copies of itself. That system can be called the first living thing, and from there life's journey continues through evolution to modern life (\vlink{529}{8:49}). As the video warns, this is far less simple than it sounds.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.9\linewidth]{FIGDIR/info_vents.jpg}
+\caption[Settings for the origin of life]{\textbf{Settings for the origin of life.} Warm volcanic ponds that dry and refill (top) and mineral chimneys at hydrothermal vents on the ocean floor (bottom) are two leading candidates. Lipid bubbles holding RNA strands represent early protocells.}\label{fig:5-vents}
+\end{figure}
+
+\section{When Did Life Begin, and Why Is It Hard to Study?}
+Ancient rocks show that life has existed on Earth almost as long as Earth itself (\vlink{547}{9:07}). Earth is about 4.5 billion years old, and the oldest traces of life are a little younger; scientists think life appeared fairly soon after Earth formed (\vlink{568}{9:28}). But that first life was nothing like a modern cell. Even the simplest single-celled organism today is highly evolved, carrying billions of years of development within it (\vlink{588}{9:48}).
+
+To solve the puzzle we need to know how that first cell formed, and here science faces challenges (\vlink{608}{10:08}). The first is that those ancient cells, or their remains, are no longer available to study. The oldest microbial fossils are imprints that do not reveal the cell's internal structure or molecular machinery (\vlink{626}{10:26}). What we do have are living cells, the descendants of those ancient ones, and by studying them we can infer what their ancestors may have been like. Even that is harder than it sounds, because it is almost impossible to estimate how many changes a cell has gone through over billions of years (\vlink{663}{11:03}).
+
+\section{Life Against Entropy}
+We can start by understanding the structure of today's cells and a few basic functions (\vlink{682}{11:22}). The physicist Erwin Schrödinger, in his book \emph{What Is Life?}, described life as a continuous struggle against \textbf{entropy} (\vlink{682}{11:22}).
+
+Entropy, in simple words, means disorder. The laws of thermodynamics tell us the universe does not like order: things tend to drift from order toward disorder (\vlink{702}{11:42}). Buy a new car or build a new house and it is in perfect order; without continuous maintenance both slowly fall apart (\vlink{721}{12:01}). A living cell, too, continuously maintains itself against entropy. It does so with its molecular machinery (\vlink{741}{12:21}).
+
+\begin{clarifybox}{Life does not break the second law}
+The second law of thermodynamics says that the total entropy of an \emph{isolated} system rises. A cell is not isolated. It takes in energy (sunlight or food) and releases heat and waste, so it can stay ordered while increasing the disorder of its surroundings. A refrigerator does the same.
+\end{clarifybox}
+
+\section{The Cell's Molecular Machinery}
+The machinery has three main parts (\vlink{760}{12:40}):
+\begin{enumerate}[leftmargin=1.6em]
+\item \textbf{DNA}, which stores information and can be copied.
+\item \textbf{Proteins}, which carry out a great many different jobs.
+\item A \textbf{lipid membrane}, which houses everything and separates the cell from its surroundings (\vlink{778}{12:58}).
+\end{enumerate}
+DNA holds the information for making every part of the cell. To make a part, the relevant information is copied into a messenger molecule and taken to a \textbf{ribosome}, which reads it and determines the order in which building blocks are joined. Those building blocks come from the fluid inside the cell, the cytoplasm, and bind one by one; chemists call this \textbf{polymerisation} (\vlink{796}{13:16}). Running the machine also needs energy. The cell's power house, the \textbf{mitochondrion}, breaks down glucose to make a molecule called ATP, which the machinery uses as fuel (\vlink{834}{13:54}). In short, a living thing is a system that takes energy from its environment and uses molecular machinery to maintain itself and make copies of itself (\vlink{853}{14:13}).
+
+\begin{clarifybox}{Two small corrections}
+The video calls the ribosome ``a kind of protein enzyme''. Ribosomes are made of RNA and protein, and the step that joins amino acids is catalysed by RNA, a fact that supports the RNA world discussed below. Mitochondria are found only in eukaryotic cells; bacteria make ATP at their cell membrane.
+\end{clarifybox}
+
+\section{The End of ``Vital Force''}
+What chemicals is life made of, and can they form through purely natural processes (\vlink{872}{14:32})? For a long time, the chemicals of life were thought special, because they were found nowhere in nature except in living things. People believed living things contained an unknown \textbf{vital force} that alone could make them (\vlink{890}{14:50}). Urea, the main ingredient of urine, had been isolated, but no one could make it in the laboratory, which seemed to confirm the idea (\vlink{910}{15:10}).
+
+In 1828 the German chemist Friedrich Wöhler synthesised urea from non-living starting materials, and the old idea began to crumble (\vlink{928}{15:28}). Later, many scientists made life-related chemicals in the laboratory without any help from living things.
+
+\subsection{The Miller--Urey experiment}
+The most famous of these experiments was carried out by Stanley Miller and Harold Urey (\vlink{949}{15:49}). They boiled gases thought to have existed in the early Earth's atmosphere, ammonia, methane and hydrogen, together with water in a sealed glass apparatus, and passed electric sparks through them. They succeeded in making several \textbf{amino acids}, the building blocks of proteins (\vlink{968}{16:08}). The molecules of life, then, need no vital force; ordinary physical and chemical processes can make them.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[BFblue,line width=1pt,fill=BFblue!10] (0,0) circle (0.75); \node[font=\sffamily\scriptsize,align=center] at (0,0) {boiling\\water};
+\fill[BFred!70] (-0.45,-1.05) rectangle (0.45,-0.85); \node[font=\sffamily\tiny,text=BFred] at (0,-1.25) {heat};
+\draw[BFgray,line width=1.5pt] (0,0.75) -- (0,2.6) -- (2.3,2.6);
+\draw[BFteal,line width=1pt,fill=BFteal!8] (3.2,2.6) circle (0.9);
+\node[font=\sffamily\scriptsize,align=center] at (3.2,2.95) {CH$_4$, NH$_3$,\\H$_2$, H$_2$O};
+\draw[BFamber,line width=1.2pt,decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}] (2.85,2.25) -- (3.55,2.25);
+\fill[BFamber] (2.85,2.25) circle (1.5pt); \fill[BFamber] (3.55,2.25) circle (1.5pt);
+\node[font=\sffamily\tiny,text=BFamber] at (3.2,1.95) {sparks};
+\draw[BFgray,line width=1.5pt] (4.1,2.6) -- (5.3,2.6) -- (5.3,0.9);
+\draw[BFblue!60,line width=3pt] (5.3,1.9) -- (5.3,1.0); \node[font=\sffamily\tiny,text=BFblue,anchor=west] at (5.45,1.45) {condenser};
+\draw[BFgray,line width=1.5pt] (5.3,0.9) -- (5.3,-0.4);
+\draw[BFviolet,line width=1pt,fill=BFviolet!10] (4.9,-0.4) rectangle (5.7,-1.2); \node[font=\sffamily\tiny,align=center,text=BFviolet] at (5.3,-1.55) {trap: amino acids\\collect here};
+\draw[BFgray,line width=1.5pt] (4.9,-0.8) -- (0.75,-0.3);
+\draw[BFarrow] (1.2,2.8) -- (2.0,2.8); \draw[BFarrow] (3.0,-0.75) -- (2.0,-0.62);
+\end{tikzpicture}
+\caption[The Miller--Urey experiment]{\textbf{The Miller--Urey experiment} (schematic). Water vapour circulates through a flask of early-atmosphere gases where electric sparks imitate lightning; the products condense and collect, and amino acids appear within days.}\label{fig:5-miller}
+\end{figure}
+
+\begin{correctionbox}{1952, not 1962}
+The captions date the experiment to 1962. Stanley Miller ran it in 1952 in Harold Urey's laboratory at the University of Chicago, and published it in 1953. Geologists now think the early atmosphere was less hydrogen-rich than Miller assumed, but later versions of the experiment with other gas mixtures, and re-analysis of Miller's own stored samples, still yield amino acids.
+\end{correctionbox}
+
+\section{The Protein-Probability Objection}
+Making the molecules is one thing; getting them to assemble into life is another (\vlink{987}{16:27}). After Miller and Urey, scientists felt close to solving the puzzle. They had shown amino acids could form on the early Earth; all that remained was to find how amino acids became \textbf{proteins}, which are the real workhorses of the cell (\vlink{1025}{17:05}).
+
+Proteins are built from amino acids joined in particular combinations. More than 500 amino acids are known, but life uses 20 of them (\vlink{1044}{17:24}). A working protein contains from about 40 to more than 100 amino acids in the right order, and a single wrong amino acid can stop it working (\vlink{1062}{17:42}). Some scientists thought proteins formed by chance in Darwin's pond, but that ran into a serious problem: the chance of so many amino acids joining in exactly the right order seemed vanishingly small (\vlink{1081}{18:01}).
+
+\begin{claimbox}{A protein is too improbable to form by chance}
+Critics, inspired by such calculations, put the probability of forming one protein molecule at one in an astronomically large number, so small that even the age of the universe would not be long enough (\vlink{1116}{18:36}).
+\end{claimbox}
+\begin{responsebox}
+Such calculations sound convincing, but research shows several problems (\vlink{1136}{18:56}).
+\begin{itemize}[leftmargin=1.2em,itemsep=1pt]
+\item \textbf{Wrong target.} The calculations use modern proteins, which have been highly refined by evolution over billions of years. The first functional proteins need not have been so complex, nor so long (\vlink{1155}{19:15}).
+\item \textbf{Short chains can work.} The video cites a 2016 study in which researchers obtained a functional molecule from a very short amino-acid chain.
+\item \textbf{Many sequences work.} Calculating the odds of one exact sequence ignores the fact that many different sequences can perform the same function (\vlink{1173}{19:33}).
+\item \textbf{Early cells were simpler.} It is wrong to assume the earliest cells, or the molecules before them, were as sophisticated as modern ones. To estimate the odds of proteins forming in nature, we should consider simple precursors, not modern proteins (\vlink{1190}{19:50}).
+\end{itemize}
+\end{responsebox}
+
+\begin{notebox}{Chemistry is not a lottery}
+Probability arguments of this kind also assume every amino acid is equally likely at every position and that the whole chain forms in one go. Real chemistry favours some bonds over others, and selection can keep partial successes. A combination lock that ``clicks'' when each dial is right is opened far faster than one that must be guessed all at once.
+\end{notebox}
+
+\section{The Chicken and the Egg: The RNA World}
+Even simple proteins leave a problem (\vlink{1207}{20:07}). A self-copying system needs at least enough information to make a copy of itself, and that information sits in DNA. But DNA cannot be copied without complex protein enzymes, and those enzymes cannot be made without the information in DNA (\vlink{1227}{20:27}). Which came first, the chicken or the egg (\vlink{1264}{21:04})?
+
+Scientists' answer is: neither. Some focused instead on a molecule that, like DNA, can store information and, like proteins, can do many different jobs: \textbf{RNA} (\vlink{1282}{21:22}). RNA is a chain of nucleotides and uses a four-letter alphabet like DNA, so it can store information (\vlink{1302}{21:42}). DNA is a double strand, two chains twisted together like a ladder; RNA is a single strand. That makes it more flexible, so it can fold like a protein and act as an enzyme, a catalyst for reactions (\vlink{1321}{22:01}). It can also make copies of itself, one of life's most important functions. For these reasons scientists proposed that RNA may be the ancestor of the modern molecules of life (\vlink{1339}{22:19}). This is the \textbf{RNA world} hypothesis.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\node[BFcard,draw=BFblue,fill=BFblue!8,text width=2.6cm] (dna) at (0,2.6) {\textbf{DNA}\\\scriptsize stores information\\(double strand)};
+\node[BFcard,draw=BFred,fill=BFred!8,text width=2.6cm] (pro) at (5.6,2.6) {\textbf{Proteins}\\\scriptsize do the work\\(enzymes)};
+\node[BFcard,draw=BFamber,fill=BFamber!12,text width=3.0cm] (rna) at (2.8,0) {\textbf{RNA}\\\scriptsize stores information \emph{and} acts as an enzyme (single strand, folds)};
+\draw[BFarrow,<->] (dna) -- node[BFedge,above]{each needs the other: chicken or egg?} (pro);
+\draw[BFarrow] (rna) -- node[BFedge,left=2pt]{information role} (dna);
+\draw[BFarrow] (rna) -- node[BFedge,right=2pt]{catalyst role} (pro);
+\end{tikzpicture}
+\caption[The RNA world breaks the circle]{\textbf{The RNA world breaks the circle.} Modern cells need DNA to make proteins and proteins to copy DNA. RNA can do both jobs, so an early RNA-based system could have come first, with DNA and proteins taking over later.}\label{fig:5-rna}
+\end{figure}
+
+\section{Can RNA Form Without a Cell?}
+Before the hypothesis could be considered credible, researchers had to show RNA could form under early-Earth conditions (\vlink{1359}{22:39}). In laboratory conditions, scientists had not only made RNA but also made RNA capable of copying itself. How this could happen naturally remained open (\vlink{1377}{22:57}).
+
+An RNA chain is made of building blocks called \textbf{nucleotides}, each linked to the next like links in a chain, by polymerisation (\vlink{1396}{23:16}). Nucleotides could form on the early Earth, but joining them into chains was hard. In a cell, joining them needs enzymes. How did they join on an early Earth without enzymes (\vlink{1414}{23:34})? Recent research gives some clues.
+\begin{itemize}[leftmargin=1.2em]
+\item \textbf{Clay as a catalyst.} Researchers at Rensselaer Polytechnic Institute in New York found that \textbf{montmorillonite}, a clay mineral formed from volcanic ash, can catalyse RNA polymerisation (\vlink{1433}{23:53}). Volcanic activity was widespread on the early Earth, so this mineral would have been plentiful, settling in the beds of water bodies.
+\item \textbf{Meteorites and drying ponds.} Researchers from McMaster University in Canada and the Max Planck Institute in Germany found that nucleotide building blocks delivered by meteorites to small, warm ponds, which repeatedly dried out and refilled, could have polymerised into RNA. They estimated that this could have happened about \textbf{4.17 billion years ago} (\vlink{1452}{24:12}).
+\end{itemize}
+
+\begin{clarifybox}{Dates and details of the RNA studies}
+The captions date the clay result to 2019. The montmorillonite work at Rensselaer was led by James Ferris and published over many years from the 1990s onward. The McMaster--Max Planck study (Pearce and colleagues) was published in 2017. The captions give its year as a garbled number.
+\end{clarifybox}
+
+\section{A Home for the Machinery: Lipid Membranes}
+One more thing is essential for life: a \textbf{membrane} (\vlink{1509}{25:09}). It gives the cell machinery a shell, a home. Without one, the molecules would drift apart in the prebiotic soup, and many reactions could not even start because the molecules would never be concentrated enough (\vlink{1528}{25:28}).
+
+Membranes are made of \textbf{lipids}, molecules with two parts: a round head that is \textbf{hydrophilic} (water-loving) and a tail that is \textbf{hydrophobic} (water-avoiding) (\vlink{1546}{25:46}). Because of this structure, lipids in water spontaneously assemble into a shell-like double layer, the lipid membrane, which can trap many kinds of molecules inside.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\foreach \a in {0,15,...,345} {
+  \fill[BFteal] (\a:1.75) circle (0.12); \draw[BFamber,line width=0.9pt] (\a:1.63) -- (\a:1.32);
+  \fill[BFteal] (\a+7.5:0.95) circle (0.11); \draw[BFamber,line width=0.9pt] (\a+7.5:1.06) -- (\a+7.5:1.3);
+}
+\node[font=\sffamily\scriptsize,align=center,text=BFviolet] at (0,0) {trapped\\molecules};
+\draw[BFviolet,decorate,decoration={snake,amplitude=1.2pt,segment length=5pt}] (-0.35,-0.4) -- (0.35,-0.4);
+\begin{scope}[xshift=4.3cm]
+\fill[BFteal] (0,0.7) circle (0.14); \draw[BFamber,line width=1.1pt] (0,0.56) -- (0,0.1);
+\node[font=\sffamily\scriptsize,anchor=west] at (0.3,0.7) {head: hydrophilic (likes water)};
+\node[font=\sffamily\scriptsize,anchor=west] at (0.3,0.3) {tail: hydrophobic (avoids water)};
+\node[font=\sffamily\scriptsize,text=BFgray,anchor=west,text width=4.6cm] at (0,-0.6) {In water, tails hide from water and heads face it, so lipids form a closed double layer: a membrane vesicle.};
+\end{scope}
+\end{tikzpicture}
+\caption[A lipid vesicle]{\textbf{A lipid vesicle.} Lipids with water-loving heads and water-avoiding tails self-assemble into a closed double layer that can hold molecules inside, a possible precursor of the cell membrane.}\label{fig:5-lipid}
+\end{figure}
+
+How did lipids form on the early Earth (\vlink{1565}{26:05})? They were once thought to form only in living cells, but scientists have found routes that work without life. Carbon monoxide and hydrogen reacting in the presence of certain minerals found on the early Earth can make lipids, and \textbf{hydrothermal vents} on the sea floor could meet these conditions (\vlink{1582}{26:22}).
+
+There is a snag. Sodium and magnesium, which would have been present in early water bodies, are sworn enemies of lipid membranes and can break them apart before they form (\vlink{1603}{26:43}). In 2019, scientists at the University of Washington reported that the presence of amino acids protects membranes from breaking up. Since amino acids were present on the early Earth, this helps explain how membranes and the molecules inside them could have survived together (\vlink{1624}{27:04}).
+
+\section{Energy from Hydrothermal Vents}
+However good a machine is, it cannot run without energy (\vlink{1644}{27:24}). Many complex chemical reactions need it. A modern cell has mitochondria, which make ATP from glucose to power its molecules (\vlink{1664}{27:44}), but mitochondria are built from many complex enzymes and could not have existed at the start. Where did the earliest cells get their energy?
+
+Scientists suggest the answer lies in the early oceans (\vlink{1684}{28:04}). At certain hydrothermal vents, reactions between minerals and seawater build porous, pipe-like rock chimneys. Hydrogen ions flow continuously across their thin mineral walls, a natural \textbf{proton gradient} that can supply energy for chemical reactions.
+
+\begin{notebox}{Why proton gradients matter}
+Every living cell today, from bacteria to humans, makes ATP by letting protons flow across a membrane through a molecular turbine called ATP synthase. Finding natural proton gradients at alkaline hydrothermal vents is one reason many researchers think life began in such places.
+\end{notebox}
+
+\section{Putting the Pieces Together}
+We have now joined the big pieces of the puzzle (\vlink{1702}{28:22}). The chemistry of life is not different from ordinary chemistry. It follows the same laws of the physical universe as any non-living thing. Exactly which processes, step by step, produced the first cell, no scientist can say directly, and that is natural, because we have no samples of the earliest cells to examine (\vlink{1720}{28:40}). We are trying to understand how the first cell arose under early-Earth conditions by studying the processes and structures of modern cells, which carry billions of years of development within them (\vlink{1736}{28:56}).
+
+\begin{casestudy}{A jumbo jet shown to people 500 years ago}
+Imagine showing a modern jumbo jet to people living 500 years ago (\vlink{1756}{29:16}). How long would it take them to understand its machinery and the technology behind it? Could they work out, from its parts, the early stages from which that technology developed? Quite possibly they would refuse to believe that people like them had built it, because they would have no idea how its materials were made (\vlink{1776}{29:36}). Forget the electronics and computers; even the aluminium body, plastic parts and rubber tyres would baffle them (\vlink{1795}{29:55}). It would be no surprise if they concluded it was made by magic, just as many people today find it convincing that life is the work of a supernatural being (\vlink{1814}{30:14}).
+
+But astonishingly complex things can begin from simple ones. The jumbo jet did not appear one day out of nowhere; every part of it has its own history of small discoveries made at different times, which together produced this marvel of engineering (\vlink{1833}{30:33}). Modern cells, likewise, did not suddenly appear; their development has a long history (\vlink{1874}{31:14}).
+\end{casestudy}
+
+\section{A Possible Scenario}
+The journey to understand life began about a century ago, and enough progress has been made to sketch what happened before the first living cell (\vlink{1874}{31:14}). We now know that the complex molecules needed for a self-sustaining cell could not have formed directly. But what we have learned clears a path to how they formed (\vlink{1894}{31:34}).
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[st/.style={BFcard,text width=2.0cm,font=\sffamily\scriptsize,minimum height=1.3cm},node distance=0.3cm]
+\node[st,draw=BFgray,fill=BFgray!8] (a) {\textbf{Simple molecules}\\gases, water, minerals};
+\node[st,draw=BFteal,fill=BFteal!8,right=of a] (b) {\textbf{Building blocks}\\amino acids, nucleotides, lipids};
+\node[st,draw=BFblue,fill=BFblue!8,right=of b] (c) {\textbf{Polymers}\\RNA chains on clay, in drying ponds};
+\node[st,draw=BFamber,fill=BFamber!10,right=of c] (d) {\textbf{Protocells}\\RNA inside lipid vesicles, vent energy};
+\node[st,draw=BFnavy,fill=BFnavy!8,right=of d] (e) {\textbf{First self-copying cell}\\$\rightarrow$ LUCA};
+\draw[BFarrow] (a) -- (b); \draw[BFarrow] (b) -- (c); \draw[BFarrow] (c) -- (d); \draw[BFarrow] (d) -- (e);
+\end{tikzpicture}
+\caption[Chemical evolution, step by step]{\textbf{Chemical evolution, step by step.} The scenario outlined in the video: each stage builds on the last, guided by chemistry rather than by chance alone.}\label{fig:5-steps}
+\end{figure}
+
+On the early Earth, near hydrothermal vents, countless lipid membranes full of organic molecules used the energy of hydrogen-ion flows to build all kinds of complex molecules (\vlink{1913}{31:53}). When a membrane burst, its contents spilled out and were absorbed by other membranes nearby, and this cycle repeated again and again (\vlink{1930}{32:10}). Eventually it gave rise to a cell that could use the materials around it to make copies of itself. That cell was different from any cell alive today, and it was the ancestor of everything living on Earth, including us (\vlink{1950}{32:30}).
+
+\begin{warningbox}{An open research question}
+The video presents this as a plausible scenario, not a settled fact. Origin-of-life research has strong results on individual steps (amino acids, nucleotides, RNA polymerisation, self-assembling membranes) but no complete laboratory route from chemistry to a living cell. Chapters~\ref{ch:10} and~\ref{ch:12} return to how close scientists have come and to the critics' objections.
+\end{warningbox}
+
+\section*{Questions and Answers}
+\begin{qabox}{Does evolution explain the origin of life?}
+No. Evolution explains how life diversified once it existed. How life arose from non-living chemistry is the separate question of abiogenesis.
+\end{qabox}
+\begin{qabox}{What did the Miller--Urey experiment show?}
+That amino acids, building blocks of proteins, form spontaneously from simple gases, water and an energy source. The chemicals of life do not need a ``vital force''.
+\end{qabox}
+\begin{qabox}{Why is RNA central to origin-of-life research?}
+RNA can store genetic information like DNA and catalyse reactions like protein enzymes, and it can copy itself. It breaks the chicken-and-egg problem between DNA and proteins.
+\end{qabox}
+\begin{qabox}{What is wrong with ``a protein is too improbable to form by chance''?}
+It assumes a long, modern, exactly specified protein must form in one random step. Early functional molecules could be short; many sequences can do the same job; and chemistry and selection are not pure chance.
+\end{qabox}
+
+\begin{summarybox}
+\begin{itemize}[leftmargin=1.2em,itemsep=2pt]
+\item Evolution explains life's diversification; abiogenesis studies how life arose from non-living matter.
+\item Life lacks a sharp definition (viruses are the classic edge case), as a gradual origin would predict.
+\item Cells keep order against entropy using DNA, proteins, a lipid membrane and an energy supply.
+\item Wöhler's urea synthesis (1828) and the Miller--Urey experiment (1952) showed life's chemicals form without life.
+\item Probability and ``watch in a bag'' arguments target a one-step, unguided assembly that abiogenesis does not propose.
+\item The RNA world, clay- and pond-driven RNA polymerisation, self-assembling lipid membranes and energy at hydrothermal vents form a plausible, still incomplete, path to the first cell.
+\end{itemize}
+\end{summarybox}
+
+\section*{Exercises}
+\begin{enumerate}[leftmargin=1.6em]
+\item Explain in two sentences why evidence for evolution does not depend on solving the origin of life.
+\item Why are viruses a problem for the textbook definition of life?
+\item What chicken-and-egg problem does the RNA world solve?
+\item Name two problems early membranes faced and the solution suggested for one of them.
+\item How does the jumbo-jet analogy apply to the complexity of modern cells?
+\end{enumerate}
+\textbf{Short answers.} (1) Evolution concerns how existing life changes and diversifies, which is observed and recorded in fossils and DNA. However life began, the evidence for later change is unaffected. (2) Outside a cell they do not grow, metabolise or reproduce, yet inside one they replicate and evolve. (3) DNA needs proteins to be copied and proteins need DNA to be made; RNA can both store information and catalyse. (4) Forming lipids without life (solved by vent chemistry) and break-up by sodium and magnesium (amino acids stabilise membranes). (5) Something highly complex can be the end product of a long history of small steps; not knowing the steps does not imply magic.

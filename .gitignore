@@ -1,0 +1,30 @@
+# raw inputs are never committed
+media/
+subs/
+frames/
+meta/
+transcripts/
+*.mp4
+*.webm
+*.m4a
+*.json3
+# build outputs
+*.pdf
+*.aux
+*.log
+*.lof
+*.lot
+*.out
+*.toc
+book/build-pass-*.txt
+dist/
+# local scratch / environments
+.venv-tr/
+ref/
+preview/
+logs/
+*.raw
+tex-install*.log
+get_subs.sh
+cover_art.jpg
+book/sample*

@@ -1,0 +1,59 @@
+\begin{titlepage}
+\AddToShipoutPictureBG*{\put(0,0){\includegraphics[width=\paperwidth,height=\paperheight]{cover.png}}}
+\null
+\end{titlepage}
+\begin{titlepage}\centering\sffamily
+\vspace*{2.2cm}
+{\fontsize{34}{38}\selectfont\bfseries\color{BFnavy} Evolution\par}\vspace{8pt}
+{\Large\color{BFteal}\bfseries The Complete Course\par}\vspace{14pt}
+{\normalsize\color{BFgray} Natural selection, speciation, the origin of life, beneficial mutations,\\ endogenous retroviruses, and the arguments for and against\par}\vspace{22pt}
+\begin{tikzpicture}[tag/.style={rounded corners=3pt,fill=#1!12,draw=#1,text=#1,font=\sffamily\bfseries\small,minimum width=2.2cm,minimum height=0.8cm}]
+\node[tag=BFteal] at (0,0) {Variation}; \node[tag=BFblue] at (2.7,0) {Selection}; \node[tag=BFamber] at (5.4,0) {Speciation}; \node[tag=BFviolet] at (8.1,0) {Evidence};
+\end{tikzpicture}\par\vspace{10pt}
+{\small\color{BFgray} How life changes, where it came from, and how to weigh the objections\par}
+\vfill
+{\Large\bfseries Arpit Explains\par}\vspace{4pt}
+{\small\color{BFgray} Book edition by Yash Kavaiya\par}\vspace{1.2cm}
+{\footnotesize\color{BFgray} A study book based on the YouTube playlist ``Evolution''\\ by the channel Arpit Explains\\ \url{%%PL%%}\par}
+\end{titlepage}
+\thispagestyle{empty}
+{\small\null\vfill
+\textbf{Evolution --- The Complete Course}\par
+Based on the YouTube series by Arpit Explains. Book edition written and typeset by Yash Kavaiya.\par\medskip
+This is an independent study book derived from the public videos in the playlist \emph{Evolution} on the YouTube channel \emph{Arpit Explains} (\url{%%PL%%}). The ideas, arguments and examples presented in the videos belong to their creator. The videos are in Hindi; this book is written in English. Correction and clarification boxes, and any errors introduced in turning spoken videos into a book, are the book editor's.\par\medskip
+Typeset with \LaTeX{} (TeX Gyre Termes and Heros). Diagrams drawn with TikZ and PGFPlots.\par}
+\clearpage
+\chapter*{About This Book}\markboth{About This Book}{}
+Where did we come from? Why are there so many kinds of living things, and why do they fit their surroundings so well? Is there a designer behind it all, or can natural processes explain life, even its origin? These questions are old, and in India they are often argued with passion, on television, on YouTube and in family conversations.
+
+This book follows the fourteen videos of the YouTube playlist \textbf{Evolution} by \textbf{Arpit Explains}, one chapter per video, in playlist order. The early chapters explain how evolution works: natural selection, why monkeys still exist, how new species form, and how sex evolved. The middle chapters turn to the origin of life and to the design argument. The later chapters take up debates and rebuttals, aimed in particular at arguments made by the Vedic scholar Agnivrat Naishthik and by members of the Arya Samaj, and at criticisms of abiogenesis research. They also present two lines of evidence, beneficial mutations and endogenous retroviruses, and close with the question of whether humans are still evolving.
+
+\section*{How the debate chapters are written}
+Several videos are replies to named critics, and the speaker's tone is sometimes sharp. This book keeps the substance and drops the heat. Each objection is stated as fairly as the video allows, in a \emph{Claim} box, followed by the video's answer in a \emph{Response} box. Where the speaker overstates a point, simplifies it until it is no longer accurate, or gets a fact wrong, a \emph{Correction} or \emph{Clarification} box says so and gives the current scientific position. The aim is a book that a reader on either side of the debate can use.
+
+\section*{How each chapter is organised}
+\begin{itemize}
+\item An \textbf{overview}, \textbf{learning objectives} and a \textbf{video box} whose timestamps open the source video where each section's material begins. Timestamps inside the text, such as \texttt{4:07}, are links too.
+\item \textbf{Teaching sections} with bold key terms, TikZ diagrams (trees, timelines, process flows), charts drawn only from numbers stated in the video, tables and illustrations.
+\item \textbf{Questions and answers}, a \textbf{chapter summary}, and \textbf{exercises} with short answers.
+\end{itemize}
+\section*{Reading the callouts}
+\begin{keyidea}{Idea}The load-bearing idea of a section.\end{keyidea}
+\begin{definitionbox}{Term}A term being pinned down.\end{definitionbox}
+\begin{notebox}{Aside}Context, history or a pointer to further reading.\end{notebox}
+\begin{warningbox}{Trap}A common misunderstanding.\end{warningbox}
+\begin{correctionbox}{Fact check}A place where the video gets a fact wrong, with the correct fact.\end{correctionbox}
+\begin{clarifybox}{Nuance}A place where the video simplifies, with the fuller picture.\end{clarifybox}
+\begin{claimbox}{An objection raised by a critic}The objection, stated fairly.\end{claimbox}
+\begin{responsebox}The answer given in the video.\end{responsebox}
+
+\section*{Sources and caption notes}
+Every chapter was written from the \emph{full} transcript of its video, read from start to finish. The videos are spoken in Hindi and have no human-written subtitles. YouTube provides automatic Hindi captions of the original audio for every video. For five videos (Chapters 1, 3, 4, 7 and 11) it also provides an \emph{English auto-dubbed audio track} with its own automatic captions; for those chapters the English dub-track captions were used as the main transcript because they are more readable. For the other nine chapters the only source was the automatic Hindi captions, which were read in full (with a romanised copy as an aid). Numbers, dates and names were checked against the original Hindi captions; where the two disagree, the Hindi original is followed and the box notes the difference. Automatic captions often garble names; where a name could not be confirmed, the book says so rather than guessing. Timestamps refer to the original video.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}rllL@{}}\toprule
+\textbf{Ch.} & \textbf{Video} & \textbf{Length} & \textbf{Transcript source}\\\midrule
+%%SOURCES%%
+\bottomrule
+\end{tabularx}\end{center}
+\tableofcontents
+\listoffigures

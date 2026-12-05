@@ -1,0 +1,21 @@
+# Evolution — The Complete Course — build status (started 2026-12-05 13:12 IST)
+- Source: playlist PLPMjy9AxmUA4R-Qg5gTuGZhXUcS4y9Dh_ "Evolution", 14 videos, channel **Arpit Explains** (user typed "Airpit").
+- Direct writing by Grok Bot executor (no BookForge/EURI). Layout/tools copied from ref/trustworthy-llms-book (tools/ adapted to this dir).
+- TeX Live installed via apt (latex-extra, pictures, fonts-extra, tex-gyre). yt-dlp at ~/.local/bin.
+- Captions: subs/*.vtt via get_subs.sh (background, retries; YouTube 429/bot-check on this IP). Preferred transcript = en-US-orig (captions of YouTube's English auto-dub track), then en, then hi-orig. tools/prep.py builds transcripts/<vid>.txt + chapters.json caption field.
+- Per chapter: src/chNN.tex (+ src/figNN/), ts in chapters.json (must be line starts in transcripts/<vid>.txt), tools/render.py N, tools/assemble.py N sampleN.
+## Progress
+- ch1 DONE 13:23 (src/ch01.tex, 5 tikz, sample1.pdf 0 errors); cover.png + front.tex done
+- ch2 DONE 13:38 (hi-orig only; 4 tikz)
+- ch3 DONE 13:55 (5 tikz + info_detective infographic)
+- ch4 DONE 13:57 (3 tikz, 2 tables)
+- ch5 DONE 14:00 (6 tikz + info_vents; hi-orig romanized via tools/roman.py; render.py strips Devanagari from yt titles)
+- ch6 DONE 14:03 (5 tikz, 1 table)
+- ch7 DONE 14:08 (5 tikz/pgf, 1 table, 21pp sample)
+- ch8 DONE 14:18 (6 tikz/pgf, 20pp sample)
+- ch9 DONE 14:21 (3 tikz/pgf + info_helpful, 20pp)
+- ch10 DONE 14:23 (3 tikz/pgf + info_factory, 16pp)
+- ch11 DONE 14:27 (5 tikz, 22pp)
+- ch12 DONE 14:30 (5 tikz/pgf, 18pp)
+- ch13 DONE 14:32 (6 tikz/pgf, 18pp)
+- ch14 DONE (4 tikz/pgf + info_future, 19pp)
